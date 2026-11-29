@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T20:00:14.655Z",
+  "updatedAt": "2026-11-29T07:24:03.436Z",
   "items": [
     {
       "id": "redcircle-8258d8c5-a5eb-4bac-bb4b-24d5eea78d3b",
@@ -12,6 +12,16 @@
       "image": "https://media.redcircle.com/images/2026/11/28/13/0efa2d9f-7ced-403b-9970-facb3cff54a6_podcast-cover.jpg",
       "audio": "https://audio4.redcircle.com/episodes/6d3a8554-fad2-4661-842b-3cc7a3ca0544/stream.mp3",
       "duration": "3374"
+    },
+    {
+      "id": "substack-https://paragonaimag.substack.com/p/how-to-prepare-for-a-job-interview",
+      "type": "article",
+      "title": "How to Prepare for a Job Interview with AI — The 7-Day Plan",
+      "url": "https://paragonaimag.substack.com/p/how-to-prepare-for-a-job-interview",
+      "publishedAt": "2026-11-28T12:27:20.000Z",
+      "summary": "Your next interviewer may not be a person at all. In today’s episode: what the AI interviewer actually scores, the free mock setup, and the 7-day plan. Subscribe free to Paragon AI MAG for…",
+      "source": "Substack",
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/gbOUi_xmzzE"
     },
     {
       "id": "youtube-kmhnPRv_78o",
@@ -35,6 +45,16 @@
       "image": "https://media.redcircle.com/images/2026/11/27/13/bc719898-4972-4781-b8c6-f2e087c6ecac_podcast-cover.jpg",
       "audio": "https://audio4.redcircle.com/episodes/58ca79e2-7da3-438c-9236-672e27ff206c/stream.mp3",
       "duration": "3998"
+    },
+    {
+      "id": "substack-https://paragonaimag.substack.com/p/episode-5-how-to-write-a-resume-with",
+      "type": "article",
+      "title": "Episode 5: How to Write a Resume with AI — The Rules That Actually Work",
+      "url": "https://paragonaimag.substack.com/p/episode-5-how-to-write-a-resume-with",
+      "publishedAt": "2026-11-27T12:31:30.000Z",
+      "summary": "Welcome back to Series 5 of Paragon AI MAG: “AI, Your Job and Your Money”. Today, the resume itself. 1 in 4 people who let AI write most of their resume lost a job over something on it —…",
+      "source": "Substack",
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/Cf10yPTG2Tg"
     },
     {
       "id": "youtube-o28r_oFLA1U",
@@ -71,6 +91,16 @@
       "duration": "2516"
     },
     {
+      "id": "substack-https://paragonaimag.substack.com/p/episode-4-how-to-use-ai-to-get-a",
+      "type": "article",
+      "title": "Episode 4: How to Use AI to Get a Job in 2026 — What Actually Works",
+      "url": "https://paragonaimag.substack.com/p/episode-4-how-to-use-ai-to-get-a",
+      "publishedAt": "2026-11-26T12:29:15.000Z",
+      "summary": "Welcome back to Series 5 of Paragon AI MAG: ‘AI, Your Job and Your Money’. Today, the cold reality of automated job applications. A programmer let a bot submit 5,000 applications and walked…",
+      "source": "Substack",
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/J5-0lD4Hw5s"
+    },
+    {
       "id": "youtube-y_FHPoS4RM0",
       "type": "video",
       "title": "5,000 APPLICATIONS. 20 INTERVIEWS.",
@@ -103,6 +133,16 @@
       "image": "https://media.redcircle.com/images/2026/11/25/13/570aa424-bdaa-4e15-b17f-02d7fafa92b5_podcast-cover.jpg",
       "audio": "https://audio4.redcircle.com/episodes/24b12da1-8f30-47d1-b142-ae7f4803402e/stream.mp3",
       "duration": "3444"
+    },
+    {
+      "id": "substack-https://paragonaimag.substack.com/p/which-jobs-are-safe-from-ai-what",
+      "type": "article",
+      "title": "Which Jobs Are Safe from AI? What the Data Actually Says",
+      "url": "https://paragonaimag.substack.com/p/which-jobs-are-safe-from-ai-what",
+      "publishedAt": "2026-11-25T13:02:00.000Z",
+      "summary": "# Which Jobs Are Safe from AI? What the Data Actually Says *Paragon AI MAG — Series 5, “AI, Your Job and Your Money”, Episode 3. Verdict: 🟢 CLEARED with a condition — “Safe is a mix, not a…",
+      "source": "Substack",
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/4MGTQFe_PmQ"
     },
     {
       "id": "youtube-QKevPFDP45I",
@@ -224,46 +264,6 @@
       "summary": "How Google Translate Works: Inside the Machine That Invented Its Own Language By Paragon AI MAG — Series 4, Episode 2 of “How the AI Tools You Use Actually Work” — 19 November 2026 In…",
       "source": "Substack",
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/sLuChvkK9MU"
-    },
-    {
-      "id": "substack-https://paragonaimag.substack.com/p/how-ai-music-generation-works",
-      "type": "article",
-      "title": "How AI Music Generation Works",
-      "url": "https://paragonaimag.substack.com/p/how-ai-music-generation-works",
-      "publishedAt": "2026-11-18T23:25:31.000Z",
-      "summary": "Thanks for reading! Subscribe for free to receive new posts and support my work. How AI Music Generation Works By Paragon AI MAG — Series 4, Episode 1. Every fact below is checked against…",
-      "source": "Substack",
-      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/LrLgGAsU-dg"
-    },
-    {
-      "id": "substack-https://paragonaimag.substack.com/p/how-ai-video-generation-works",
-      "type": "article",
-      "title": "How AI Video Generation Works",
-      "url": "https://paragonaimag.substack.com/p/how-ai-video-generation-works",
-      "publishedAt": "2026-11-17T12:59:23.000Z",
-      "summary": "In February 2024, filmmaker Tyler Perry watched a demonstration of OpenAI’s Sora, an AI system that could turn a written sentence into realistic video footage. Days later, Perry announced…",
-      "source": "Substack",
-      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/Ew7yFjZX92w"
-    },
-    {
-      "id": "substack-https://paragonaimag.substack.com/p/how-ai-detectors-work",
-      "type": "article",
-      "title": "How AI Detectors Work",
-      "url": "https://paragonaimag.substack.com/p/how-ai-detectors-work",
-      "publishedAt": "2026-11-16T12:34:45.000Z",
-      "summary": "How AI Detectors Work (Series 3, Episode 4) Seven popular AI detectors wrongly flagged more than half of the essays written by real students learning English — 61 out of every 100. In the…",
-      "source": "Substack",
-      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/RyvEyk0pdYs"
-    },
-    {
-      "id": "substack-https://paragonaimag.substack.com/p/how-face-recognition-works-series",
-      "type": "article",
-      "title": "How Face Recognition Works (Series 3, Episode 3)",
-      "url": "https://paragonaimag.substack.com/p/how-face-recognition-works-series",
-      "publishedAt": "2026-11-15T12:27:29.000Z",
-      "summary": "Your phone fires 30,000 invisible dots at your face every time you unlock it — and it never takes a photo of you. In the third episode of our series \"How the AI Tools You Use Actually…",
-      "source": "Substack",
-      "image": "https://substackcdn.com/image/fetch/$s_!k3hb!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3fe2582c-2ebe-4e9a-b043-ad8ecaf3893d_400x400.png"
     }
   ]
 }
