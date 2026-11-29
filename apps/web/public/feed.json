@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-11-29T07:24:03.436Z",
+  "updatedAt": "2026-11-29T20:29:49.165Z",
   "items": [
+    {
+      "id": "redcircle-2b6a312a-8c7d-49b5-9120-8fc467ab4544",
+      "type": "podcast",
+      "title": "How to Write a Cover Letter with AI — Without Sounding Like a Robot (Series 6, Episode 2)",
+      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/e33355d2-b8e9-43ed-b595-d71290171089",
+      "publishedAt": "2026-11-29T13:13:01.000Z",
+      "summary": "How to write a cover letter with AI — without sounding like a robot. In a blind test, 82% of hiring managers could not tell which cover letters ChatGPT wrote — but 88% of them say they can.…",
+      "source": "RedCircle",
+      "image": "https://media.redcircle.com/images/2026/11/29/13/f39c0c78-d523-4ba8-b292-155b0549f4ce_podcast-cover.jpg",
+      "audio": "https://audio4.redcircle.com/episodes/e33355d2-b8e9-43ed-b595-d71290171089/stream.mp3",
+      "duration": "2361"
+    },
+    {
+      "id": "youtube-3ubnx8-Dkuk",
+      "type": "video",
+      "title": "How to Write a Cover Letter with AI — Without Sounding Like a Robot",
+      "url": "https://www.youtube.com/shorts/3ubnx8-Dkuk",
+      "publishedAt": "2026-11-29T12:18:34.000Z",
+      "summary": "82% of hiring managers couldn't spot ChatGPT cover letters in a blind test, but 88% claim they can. Here is why your AI cover letter gets rejected — and how to fix it in 30 minutes. Watch…",
+      "source": "YouTube",
+      "image": "https://i4.ytimg.com/vi/3ubnx8-Dkuk/hqdefault.jpg",
+      "videoId": "3ubnx8-Dkuk"
+    },
     {
       "id": "redcircle-8258d8c5-a5eb-4bac-bb4b-24d5eea78d3b",
       "type": "podcast",
@@ -179,17 +202,6 @@
       "duration": "2432"
     },
     {
-      "id": "youtube-G0L3PrnlQGM",
-      "type": "video",
-      "title": "5 JOBS LEFT? DATA SAYS NO.",
-      "url": "https://www.youtube.com/shorts/G0L3PrnlQGM",
-      "publishedAt": "2026-11-24T12:17:57.000Z",
-      "summary": "A video saying only 5 jobs survive by 2030 has 25 million views. The data says no — US unemployment is 4.1%, with 165,000 jobs added in October. But young workers in AI-exposed jobs are 19%…",
-      "source": "YouTube",
-      "image": "https://i4.ytimg.com/vi/G0L3PrnlQGM/hqdefault.jpg",
-      "videoId": "G0L3PrnlQGM"
-    },
-    {
       "id": "redcircle-4e7702d4-a243-4536-be68-ced782c9003f",
       "type": "podcast",
       "title": "How to Make Money with AI — What Actually Works in 2026",
@@ -232,18 +244,6 @@
       "summary": "A self-driving car starts braking in a tenth of a second; a surprised human takes a second and a half. At motorway speed, that gap is forty metres of road. In today’s deep dive we unpack…",
       "source": "Substack",
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/Goi9kQknAI4"
-    },
-    {
-      "id": "redcircle-90b6a5ab-b919-435f-90b6-7c2aa0eda98a",
-      "type": "podcast",
-      "title": "How Do Self-Driving Cars Work? Inside the Robot Brain",
-      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/4046051b-b6c3-48f2-9d53-cd726f04b22f",
-      "publishedAt": "2026-11-21T12:21:42.000Z",
-      "summary": "How do self-driving cars work? There is already a taxi with no driver that does half a million paid rides every week. Waymo's driverless fleet has driven 271 million miles — with 93% fewer…",
-      "source": "RedCircle",
-      "image": "https://media.redcircle.com/images/2026/11/21/12/ee104613-3b11-4691-8789-8b2d73b26d6f_podcast-cover.jpg",
-      "audio": "https://audio4.redcircle.com/episodes/4046051b-b6c3-48f2-9d53-cd726f04b22f/stream.mp3",
-      "duration": "3322"
     },
     {
       "id": "substack-https://paragonaimag.substack.com/p/how-netflix-and-spotify-know-what",
