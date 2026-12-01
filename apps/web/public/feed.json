@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-11-30T08:16:52.573Z",
+  "updatedAt": "2026-12-01T01:59:06.773Z",
   "items": [
+    {
+      "id": "redcircle-3cc0ece8-4ab8-4b3b-adbf-527b6c9faf75",
+      "type": "podcast",
+      "title": "How to Create a LinkedIn Profile with AI — Without Sounding Like a Robot",
+      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/42943ef8-e1ba-4bd7-9f05-b312a88ede95",
+      "publishedAt": "2026-11-30T12:43:03.000Z",
+      "summary": "Paragon AI MAGHow to create a LinkedIn profile with AI — without sounding like a robot. A complete LinkedIn profile gets 40 times more opportunities than an incomplete one — that is…",
+      "source": "RedCircle",
+      "image": "https://media.redcircle.com/images/2026/11/30/12/dacde290-5394-4143-90fd-43e8c82b67ed_podcast-cover.jpg",
+      "audio": "https://audio4.redcircle.com/episodes/42943ef8-e1ba-4bd7-9f05-b312a88ede95/stream.mp3",
+      "duration": "2693"
+    },
+    {
+      "id": "youtube-lInmZWUq7UU",
+      "type": "video",
+      "title": "How to Create a LinkedIn Profile with AI — Without Sounding Like a Robot",
+      "url": "https://www.youtube.com/shorts/lInmZWUq7UU",
+      "publishedAt": "2026-11-30T12:19:00.000Z",
+      "summary": "88% of hiring managers say they can tell when AI wrote your LinkedIn profile. In a blind test, only 18% actually could. Here is the 30-minute method to build a profile recruiters actually…",
+      "source": "YouTube",
+      "image": "https://i1.ytimg.com/vi/lInmZWUq7UU/hqdefault.jpg",
+      "videoId": "lInmZWUq7UU"
+    },
     {
       "id": "redcircle-2b6a312a-8c7d-49b5-9120-8fc467ab4544",
       "type": "podcast",
@@ -179,17 +202,6 @@
       "videoId": "QKevPFDP45I"
     },
     {
-      "id": "youtube-4MGTQFe_PmQ",
-      "type": "video",
-      "title": "Which Jobs Are Safe from AI? What the Data Actually Says",
-      "url": "https://www.youtube.com/watch?v=4MGTQFe_PmQ",
-      "publishedAt": "2026-11-25T12:16:45.000Z",
-      "summary": "which jobs are safe from AI? A viral video claiming only two types of jobs are safe from AI just hit 1.2 million views. But when you look at the actual labour statistics, robotics…",
-      "source": "YouTube",
-      "image": "https://i1.ytimg.com/vi/4MGTQFe_PmQ/hqdefault.jpg",
-      "videoId": "4MGTQFe_PmQ"
-    },
-    {
       "id": "redcircle-5a59d346-1bb5-45a4-b99c-319ee07ee42b",
       "type": "podcast",
       "title": "Will AI Take Your Job? What the Data Actually Says",
@@ -212,18 +224,6 @@
       "image": "https://media.redcircle.com/images/2026/11/23/12/0d562a54-5566-405b-acc9-a02fc2b7947d_podcast-cover.jpg",
       "audio": "https://audio4.redcircle.com/episodes/db0f23f5-ca58-4363-8f40-56120f7ae29f/stream.mp3",
       "duration": "3700"
-    },
-    {
-      "id": "redcircle-7c7b36f0-34d0-414d-844a-e76f485b8eca",
-      "type": "podcast",
-      "title": "How AI Search Works — And Why Nobody Clicks Anymore",
-      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/a563295e-c2be-4998-a6dc-29387fb7a958",
-      "publishedAt": "2026-11-22T12:56:45.000Z",
-      "summary": "How does AI search work — and why does nobody click anymore? More than two in three Google searches in the US now end with nobody clicking anything. Google's AI Overviews reach over 2.5…",
-      "source": "RedCircle",
-      "image": "https://media.redcircle.com/images/2026/11/22/12/625d8dae-c7a7-48f4-a3ab-0afbbfd14c63_podcast-cover.jpg",
-      "audio": "https://audio4.redcircle.com/episodes/a563295e-c2be-4998-a6dc-29387fb7a958/stream.mp3",
-      "duration": "1556"
     },
     {
       "id": "substack-https://paragonaimag.substack.com/p/how-ai-search-works-and-why-nobody",
