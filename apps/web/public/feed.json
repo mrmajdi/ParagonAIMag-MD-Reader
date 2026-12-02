@@ -1,6 +1,49 @@
 {
-  "updatedAt": "2026-12-01T01:59:06.773Z",
+  "updatedAt": "2026-12-02T02:25:40.189Z",
   "items": [
+    {
+      "id": "redcircle-dc158d69-75df-4858-97b0-b6848cb5e450",
+      "type": "podcast",
+      "title": "How to Negotiate a Job Offer — With AI as Your Coach",
+      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/9492ba07-8f79-4595-af58-f261f45ddda9",
+      "publishedAt": "2026-12-01T13:15:24.000Z",
+      "summary": "Paragon AI MAG — See AI's next breakthrough, before it changes everything. How to negotiate a job offer — with AI as your coach, not your calculator. The average person who negotiates walks…",
+      "source": "RedCircle",
+      "image": "https://media.redcircle.com/images/2026/12/1/13/fe03e014-e278-4b63-8eb9-b37d9bdcd984_podcast-cover.jpg",
+      "audio": "https://audio4.redcircle.com/episodes/9492ba07-8f79-4595-af58-f261f45ddda9/stream.mp3",
+      "duration": "2835"
+    },
+    {
+      "id": "substack-https://paragonaimag.substack.com/p/how-to-negotiate-a-job-offer-with",
+      "type": "article",
+      "title": "How to Negotiate a Job Offer — With AI as Your Coach",
+      "url": "https://paragonaimag.substack.com/p/how-to-negotiate-a-job-offer-with",
+      "publishedAt": "2026-12-01T12:27:09.000Z",
+      "summary": "🎧 Listen to the full podcast episode: https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/9492ba07-8f79-4595-af58-f261f45ddda9",
+      "source": "Substack",
+      "image": "https://substackcdn.com/image/fetch/$s_!k3hb!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3fe2582c-2ebe-4e9a-b043-ad8ecaf3893d_400x400.png"
+    },
+    {
+      "id": "youtube-IzZFYE2WC2M",
+      "type": "video",
+      "title": "How to Negotiate a Job Offer — With AI as Your Coach",
+      "url": "https://www.youtube.com/shorts/IzZFYE2WC2M",
+      "publishedAt": "2026-12-01T12:17:45.000Z",
+      "summary": "https://youtu.be/Fs_SHXFDpAA Full video: How to Negotiate a Job Offer — With AI as Your Coach | Paragon AI MAG",
+      "source": "YouTube",
+      "image": "https://i2.ytimg.com/vi/IzZFYE2WC2M/hqdefault.jpg",
+      "videoId": "IzZFYE2WC2M"
+    },
+    {
+      "id": "substack-https://paragonaimag.substack.com/p/how-to-create-a-linkedin-profile",
+      "type": "article",
+      "title": "How to Create a LinkedIn Profile with AI — Without Sounding Like a Robot",
+      "url": "https://paragonaimag.substack.com/p/how-to-create-a-linkedin-profile",
+      "publishedAt": "2026-11-30T13:24:06.000Z",
+      "summary": "A complete LinkedIn profile gets 40 times more opportunities than an incomplete one — LinkedIn’s own number. But LinkedIn’s own AI now reads your profile before any recruiter does. In…",
+      "source": "Substack",
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/5BYbUaBi1qo"
+    },
     {
       "id": "redcircle-3cc0ece8-4ab8-4b3b-adbf-527b6c9faf75",
       "type": "podcast",
@@ -35,6 +78,16 @@
       "image": "https://media.redcircle.com/images/2026/11/29/13/f39c0c78-d523-4ba8-b292-155b0549f4ce_podcast-cover.jpg",
       "audio": "https://audio4.redcircle.com/episodes/e33355d2-b8e9-43ed-b595-d71290171089/stream.mp3",
       "duration": "2361"
+    },
+    {
+      "id": "substack-https://paragonaimag.substack.com/p/how-to-write-a-cover-letter-with",
+      "type": "article",
+      "title": "How to Write a Cover Letter with AI — Without Sounding Like a Robot",
+      "url": "https://paragonaimag.substack.com/p/how-to-write-a-cover-letter-with",
+      "publishedAt": "2026-11-29T12:26:22.000Z",
+      "summary": "In a blind test, 82% of hiring managers could not tell which cover letters ChatGPT wrote — yet 88% say they can spot AI. In today’s episode: the dead words that give a letter away, the…",
+      "source": "Substack",
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/Sf-1NRh_FrE"
     },
     {
       "id": "youtube-3ubnx8-Dkuk",
@@ -191,17 +244,6 @@
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/4MGTQFe_PmQ"
     },
     {
-      "id": "youtube-QKevPFDP45I",
-      "type": "video",
-      "title": "ONLY 2 TYPES SAFE? DATA SAYS NO.",
-      "url": "https://www.youtube.com/shorts/QKevPFDP45I",
-      "publishedAt": "2026-11-25T12:17:56.000Z",
-      "summary": "A viral video claiming only two types of jobs are safe from AI has 1.2 million views. The data says no — safety is three ingredients: hands, trust and judgement. The #1 source of new jobs…",
-      "source": "YouTube",
-      "image": "https://i2.ytimg.com/vi/QKevPFDP45I/hqdefault.jpg",
-      "videoId": "QKevPFDP45I"
-    },
-    {
       "id": "redcircle-5a59d346-1bb5-45a4-b99c-319ee07ee42b",
       "type": "podcast",
       "title": "Will AI Take Your Job? What the Data Actually Says",
@@ -214,18 +256,6 @@
       "duration": "2432"
     },
     {
-      "id": "redcircle-4e7702d4-a243-4536-be68-ced782c9003f",
-      "type": "podcast",
-      "title": "How to Make Money with AI — What Actually Works in 2026",
-      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/db0f23f5-ca58-4363-8f40-56120f7ae29f",
-      "publishedAt": "2026-11-23T12:22:23.000Z",
-      "summary": "Paragon AI MAG — one video and one podcast episode every day. Follow Paragon AI MAG so you never miss an episode. How to make money with AI — what actually works in 2026? A video promising…",
-      "source": "RedCircle",
-      "image": "https://media.redcircle.com/images/2026/11/23/12/0d562a54-5566-405b-acc9-a02fc2b7947d_podcast-cover.jpg",
-      "audio": "https://audio4.redcircle.com/episodes/db0f23f5-ca58-4363-8f40-56120f7ae29f/stream.mp3",
-      "duration": "3700"
-    },
-    {
       "id": "substack-https://paragonaimag.substack.com/p/how-ai-search-works-and-why-nobody",
       "type": "article",
       "title": "How AI Search Works — And Why Nobody Clicks Anymore",
@@ -234,36 +264,6 @@
       "summary": "More than two in three US Google searches now end on the results page, with nobody clicking anything. In today’s deep dive we unpack the machine behind it: the five-step pipeline of crawl,…",
       "source": "Substack",
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/QyStmo6Apk0"
-    },
-    {
-      "id": "substack-https://paragonaimag.substack.com/p/how-do-self-driving-cars-work-inside",
-      "type": "article",
-      "title": "How Do Self-Driving Cars Work? Inside the Robot Brain",
-      "url": "https://paragonaimag.substack.com/p/how-do-self-driving-cars-work-inside",
-      "publishedAt": "2026-11-21T12:35:17.000Z",
-      "summary": "A self-driving car starts braking in a tenth of a second; a surprised human takes a second and a half. At motorway speed, that gap is forty metres of road. In today’s deep dive we unpack…",
-      "source": "Substack",
-      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/Goi9kQknAI4"
-    },
-    {
-      "id": "substack-https://paragonaimag.substack.com/p/how-netflix-and-spotify-know-what",
-      "type": "article",
-      "title": "How Netflix and Spotify Know What You Want Next",
-      "url": "https://paragonaimag.substack.com/p/how-netflix-and-spotify-know-what",
-      "publishedAt": "2026-11-20T12:42:47.000Z",
-      "summary": "How Netflix and Spotify Know What You Want Next Paragon AI MAG — Series 4, Episode 3 — \"How the AI Tools You Use Actually Work\" It is a familiar ritual: you collapse onto the couch on a…",
-      "source": "Substack",
-      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/jIzRd3k9JCs"
-    },
-    {
-      "id": "substack-https://paragonaimag.substack.com/p/how-google-translate-works",
-      "type": "article",
-      "title": "How Google Translate Works",
-      "url": "https://paragonaimag.substack.com/p/how-google-translate-works",
-      "publishedAt": "2026-11-19T12:33:33.000Z",
-      "summary": "How Google Translate Works: Inside the Machine That Invented Its Own Language By Paragon AI MAG — Series 4, Episode 2 of “How the AI Tools You Use Actually Work” — 19 November 2026 In…",
-      "source": "Substack",
-      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/sLuChvkK9MU"
     }
   ]
 }
