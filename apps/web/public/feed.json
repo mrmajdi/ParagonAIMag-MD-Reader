@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-02T02:25:40.189Z",
+  "updatedAt": "2026-12-03T07:13:36.168Z",
   "items": [
+    {
+      "id": "redcircle-a89eebdd-5293-4033-aa25-7e3e27b2845e",
+      "type": "podcast",
+      "title": "What Is an AI Agent? The AI That Does the Job, Not Just Talks",
+      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/4ff03e37-97af-49b0-947d-be8a80a1cea3",
+      "publishedAt": "2026-12-02T13:18:19.000Z",
+      "summary": "A chatbot answers your question. An agent finishes the job — and that one difference changes everything. In this episode: the 30-year-old definition, the think-act-observe-repeat loop, the…",
+      "source": "RedCircle",
+      "image": "https://media.redcircle.com/images/2026/12/2/13/2f9788ca-a498-4068-906a-795992bf4183_podcast-cover.jpg",
+      "audio": "https://audio4.redcircle.com/episodes/4ff03e37-97af-49b0-947d-be8a80a1cea3/stream.mp3",
+      "duration": "2876"
+    },
+    {
+      "id": "youtube-4l2cDYBY-qI",
+      "type": "video",
+      "title": "What Is an AI Agent? The AI That Does the Job, Not Just Talks",
+      "url": "https://www.youtube.com/shorts/4l2cDYBY-qI",
+      "publishedAt": "2026-12-02T12:15:53.000Z",
+      "summary": "A chatbot answers your question. An agent finishes the job — and in the biggest public test, every AI agent could be tricked. 272,000 attacks. 8,648 got through. Every model fell for it.…",
+      "source": "YouTube",
+      "image": "https://i1.ytimg.com/vi/4l2cDYBY-qI/hqdefault.jpg",
+      "videoId": "4l2cDYBY-qI"
+    },
     {
       "id": "redcircle-dc158d69-75df-4858-97b0-b6848cb5e450",
       "type": "podcast",
@@ -211,17 +234,6 @@
       "videoId": "y_FHPoS4RM0"
     },
     {
-      "id": "youtube-J5-0lD4Hw5s",
-      "type": "video",
-      "title": "How to Use AI to Get a Job in 2026 — What Actually Works",
-      "url": "https://www.youtube.com/watch?v=J5-0lD4Hw5s",
-      "publishedAt": "2026-11-26T12:16:13.000Z",
-      "summary": "how to use AI to get a job in 2026? A programmer let a bot apply to 5,000 jobs and got the same 20 interviews as applying by hand to 200 — a 0.4% success rate. Twenty times the volume, the…",
-      "source": "YouTube",
-      "image": "https://i3.ytimg.com/vi/J5-0lD4Hw5s/hqdefault.jpg",
-      "videoId": "J5-0lD4Hw5s"
-    },
-    {
       "id": "redcircle-72ad76a9-fcc9-4cc7-af23-3fbce7088857",
       "type": "podcast",
       "title": "Which Jobs Are Safe from AI? What the Data Actually Says",
@@ -242,18 +254,6 @@
       "summary": "# Which Jobs Are Safe from AI? What the Data Actually Says *Paragon AI MAG — Series 5, “AI, Your Job and Your Money”, Episode 3. Verdict: 🟢 CLEARED with a condition — “Safe is a mix, not a…",
       "source": "Substack",
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/4MGTQFe_PmQ"
-    },
-    {
-      "id": "redcircle-5a59d346-1bb5-45a4-b99c-319ee07ee42b",
-      "type": "podcast",
-      "title": "Will AI Take Your Job? What the Data Actually Says",
-      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/0222f3eb-e982-461d-892a-c5e08918afd5",
-      "publishedAt": "2026-11-24T15:40:26.000Z",
-      "summary": "Paragon AI MAG — Series 5, \"AI, Your Job and Your Money\", Episode 2. Follow Paragon AI MAG so you never miss an episode. Will AI take your job? A video claiming only 5 jobs will survive by…",
-      "source": "RedCircle",
-      "image": "https://media.redcircle.com/images/2026/11/24/15/ee1dcf17-9644-4e85-b740-c5c8ba7dea48_podcast-cover.jpg",
-      "audio": "https://audio4.redcircle.com/episodes/0222f3eb-e982-461d-892a-c5e08918afd5/stream.mp3",
-      "duration": "2432"
     },
     {
       "id": "substack-https://paragonaimag.substack.com/p/how-ai-search-works-and-why-nobody",
