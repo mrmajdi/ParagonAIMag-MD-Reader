@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-04T07:54:55.656Z",
+  "updatedAt": "2026-12-04T20:49:03.808Z",
   "items": [
+    {
+      "id": "redcircle-d418d7b6-4d73-433d-8307-dec2d8cf5e90",
+      "type": "podcast",
+      "title": "How to Tell If an Image Is AI-Generated",
+      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/eaf62b74-eca5-460e-9aae-1374a0cf898f",
+      "publishedAt": "2026-12-04T13:31:01.000Z",
+      "summary": "Paragon AI MAG — one video and one podcast episode every day. Follow Paragon AI MAG so you never miss an episode. You absolutely cannot tell anymore. In a real test, people told real photos…",
+      "source": "RedCircle",
+      "image": "https://media.redcircle.com/images/2026/12/4/13/e1b43023-e453-44bc-b367-6311814bbecd_podcast-cover.jpg",
+      "audio": "https://audio4.redcircle.com/episodes/eaf62b74-eca5-460e-9aae-1374a0cf898f/stream.mp3",
+      "duration": "2859"
+    },
+    {
+      "id": "youtube-Ij5GqK4GiUc",
+      "type": "video",
+      "title": "How to Tell If an Image Is AI-Generated",
+      "url": "https://www.youtube.com/shorts/Ij5GqK4GiUc",
+      "publishedAt": "2026-12-04T12:18:33.000Z",
+      "summary": "You absolutely cannot tell anymore. In a real test, people told real photos from AI images correctly only 54% of the time — barely better than flipping a coin. Zoom the hands. Read the…",
+      "source": "YouTube",
+      "image": "https://i2.ytimg.com/vi/Ij5GqK4GiUc/hqdefault.jpg",
+      "videoId": "Ij5GqK4GiUc"
+    },
     {
       "id": "redcircle-c26f8e9d-6208-4528-b181-5e1808290962",
       "type": "podcast",
@@ -211,29 +234,6 @@
       "source": "YouTube",
       "image": "https://i4.ytimg.com/vi/o28r_oFLA1U/hqdefault.jpg",
       "videoId": "o28r_oFLA1U"
-    },
-    {
-      "id": "youtube-Cf10yPTG2Tg",
-      "type": "video",
-      "title": "How to Write a Resume with AI — The Rules That Actually Work",
-      "url": "https://www.youtube.com/watch?v=Cf10yPTG2Tg",
-      "publishedAt": "2026-11-27T12:16:45.000Z",
-      "summary": "how to write a resume with AI? 1 in 4 people who let AI write most of their resume lost a job over something on it — 74.8% of heavy AI users had an inaccuracy on their resume, against 37.3%…",
-      "source": "YouTube",
-      "image": "https://i4.ytimg.com/vi/Cf10yPTG2Tg/hqdefault.jpg",
-      "videoId": "Cf10yPTG2Tg"
-    },
-    {
-      "id": "redcircle-ca5f7f2f-4fb0-4915-b2c0-1355e24b7fc3",
-      "type": "podcast",
-      "title": "Why Automated Job Application Bots Fail",
-      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/51c1204a-ddfb-46d9-bf12-8d181509762c",
-      "publishedAt": "2026-11-26T13:01:14.000Z",
-      "summary": "How to use AI to get a job in 2026? A programmer let a bot apply to 5,000 jobs and got the same 20 interviews as applying by hand to 200 — a 0.4% success rate. But the same data has a…",
-      "source": "RedCircle",
-      "image": "https://media.redcircle.com/images/2026/11/26/12/6ecdd993-f191-41f8-9a18-4abca353f53e_podcast-cover.jpg",
-      "audio": "https://audio4.redcircle.com/episodes/51c1204a-ddfb-46d9-bf12-8d181509762c/stream.mp3",
-      "duration": "2516"
     },
     {
       "id": "substack-https://paragonaimag.substack.com/p/episode-4-how-to-use-ai-to-get-a",
