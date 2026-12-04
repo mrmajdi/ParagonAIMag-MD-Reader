@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-03T07:13:36.168Z",
+  "updatedAt": "2026-12-04T07:54:55.656Z",
   "items": [
+    {
+      "id": "redcircle-c26f8e9d-6208-4528-b181-5e1808290962",
+      "type": "podcast",
+      "title": "AI vs Machine Learning vs Deep Learning — Finally Clear",
+      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/3ad9a88b-5ca5-47fd-b797-648be993469e",
+      "publishedAt": "2026-12-03T12:56:54.000Z",
+      "summary": "AI is not one thing. It is four things, nested like dolls. — and companies count on you not knowing which is which. In this episode: the 70-year story from Turing's question in 1950 to…",
+      "source": "RedCircle",
+      "image": "https://media.redcircle.com/images/2026/12/3/12/96e8ad39-b610-4e24-88da-012b49618202_podcast-cover.jpg",
+      "audio": "https://audio4.redcircle.com/episodes/3ad9a88b-5ca5-47fd-b797-648be993469e/stream.mp3",
+      "duration": "3393"
+    },
+    {
+      "id": "youtube-HxyF-EtMmcw",
+      "type": "video",
+      "title": "AI vs Machine Learning vs Deep Learning — Finally Clear",
+      "url": "https://www.youtube.com/shorts/HxyF-EtMmcw",
+      "publishedAt": "2026-12-03T12:16:45.000Z",
+      "summary": "AI is not one thing. It is four things, nested like dolls — and companies count on you not knowing which is which. If it predicts, it's machine learning. If it creates, it's generative. If…",
+      "source": "YouTube",
+      "image": "https://i1.ytimg.com/vi/HxyF-EtMmcw/hqdefault.jpg",
+      "videoId": "HxyF-EtMmcw"
+    },
     {
       "id": "redcircle-a89eebdd-5293-4033-aa25-7e3e27b2845e",
       "type": "podcast",
@@ -221,29 +244,6 @@
       "summary": "Welcome back to Series 5 of Paragon AI MAG: ‘AI, Your Job and Your Money’. Today, the cold reality of automated job applications. A programmer let a bot submit 5,000 applications and walked…",
       "source": "Substack",
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/J5-0lD4Hw5s"
-    },
-    {
-      "id": "youtube-y_FHPoS4RM0",
-      "type": "video",
-      "title": "5,000 APPLICATIONS. 20 INTERVIEWS.",
-      "url": "https://www.youtube.com/shorts/y_FHPoS4RM0",
-      "publishedAt": "2026-11-26T12:19:00.000Z",
-      "summary": "A programmer let a bot apply to 5,000 jobs and got the same 20 interviews as applying by hand to 200 — a 0.4% success rate. AI as an editor gets you hired 8% more, with ~10% higher pay…",
-      "source": "YouTube",
-      "image": "https://i2.ytimg.com/vi/y_FHPoS4RM0/hqdefault.jpg",
-      "videoId": "y_FHPoS4RM0"
-    },
-    {
-      "id": "redcircle-72ad76a9-fcc9-4cc7-af23-3fbce7088857",
-      "type": "podcast",
-      "title": "Which Jobs Are Safe from AI? What the Data Actually Says",
-      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/24b12da1-8f30-47d1-b142-ae7f4803402e",
-      "publishedAt": "2026-11-25T13:45:50.000Z",
-      "summary": "Paragon AI MAG — Series 5, Episode 3: Which Jobs Are Safe from AI? What the Data Actually Says Follow Paragon AI MAG so you never miss an episode. Which jobs are safe from AI? A viral video…",
-      "source": "RedCircle",
-      "image": "https://media.redcircle.com/images/2026/11/25/13/570aa424-bdaa-4e15-b17f-02d7fafa92b5_podcast-cover.jpg",
-      "audio": "https://audio4.redcircle.com/episodes/24b12da1-8f30-47d1-b142-ae7f4803402e/stream.mp3",
-      "duration": "3444"
     },
     {
       "id": "substack-https://paragonaimag.substack.com/p/which-jobs-are-safe-from-ai-what",
