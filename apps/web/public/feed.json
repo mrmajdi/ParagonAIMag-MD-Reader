@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-12-05T07:43:23.762Z",
+  "updatedAt": "2026-12-05T20:28:18.127Z",
   "items": [
+    {
+      "id": "redcircle-26637cc7-b577-4381-ba0d-227bba32e6db",
+      "type": "podcast",
+      "title": "Why Does AI Hallucinate? The Confident Guess",
+      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/57a833e7-8f0c-40a0-b422-9f457784ae09",
+      "publishedAt": "2026-12-05T13:12:40.000Z",
+      "summary": "Why does AI hallucinate? ChatGPT gets factual questions wrong almost half the time without web search — and sounds completely sure about it. In today's episode we walk through the real…",
+      "source": "RedCircle",
+      "image": "https://media.redcircle.com/images/2026/12/5/13/7c107fe2-d2e9-4f92-a1f0-d0185a5a4003_podcast-cover.jpg",
+      "audio": "https://audio4.redcircle.com/episodes/57a833e7-8f0c-40a0-b422-9f457784ae09/stream.mp3",
+      "duration": "2795"
+    },
+    {
+      "id": "substack-https://paragonaimag.substack.com/p/why-does-ai-hallucinate",
+      "type": "article",
+      "title": "Why Does AI Hallucinate?",
+      "url": "https://paragonaimag.substack.com/p/why-does-ai-hallucinate",
+      "publishedAt": "2026-12-05T12:31:26.000Z",
+      "summary": "In today’s Paragon AI MAG episode: why AI hallucinates. Prompt tricks cut errors by only 5–15%. Grounding — connecting the model to real documents and live search — cuts them by 75–90%.…",
+      "source": "Substack",
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/hou7ejHHscQ"
+    },
+    {
+      "id": "youtube-uc89Q4NFzBI",
+      "type": "video",
+      "title": "AI Could Wipe Out Half of Entry-Level White-Collar Jobs",
+      "url": "https://www.youtube.com/shorts/uc89Q4NFzBI",
+      "publishedAt": "2026-12-05T12:19:35.000Z",
+      "summary": "AI could wipe out half of all entry-level white-collar jobs in 1–5 years. That's not our claim — that's Anthropic's CEO, Dario Amodei. And programmers are the most exposed group of all: 75%…",
+      "source": "YouTube",
+      "image": "https://i2.ytimg.com/vi/uc89Q4NFzBI/hqdefault.jpg",
+      "videoId": "uc89Q4NFzBI"
+    },
+    {
+      "id": "youtube-QTFRb_eGQ4E",
+      "type": "video",
+      "title": "Why Does AI Hallucinate? The Confident Guess",
+      "url": "https://www.youtube.com/shorts/QTFRb_eGQ4E",
+      "publishedAt": "2026-12-05T12:17:24.000Z",
+      "summary": "ChatGPT gets it wrong almost half the time — and sounds 100% sure about it. GPT-5 fails 47% of trivia questions without web search. The fix takes 30 seconds, and it's in the full video.…",
+      "source": "YouTube",
+      "image": "https://i2.ytimg.com/vi/QTFRb_eGQ4E/hqdefault.jpg",
+      "videoId": "QTFRb_eGQ4E"
+    },
     {
       "id": "redcircle-d418d7b6-4d73-433d-8307-dec2d8cf5e90",
       "type": "podcast",
@@ -220,50 +264,6 @@
       "summary": "Your next interviewer may not be a person at all. In today’s episode: what the AI interviewer actually scores, the free mock setup, and the 7-day plan. Subscribe free to Paragon AI MAG for…",
       "source": "Substack",
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/gbOUi_xmzzE"
-    },
-    {
-      "id": "youtube-kmhnPRv_78o",
-      "type": "video",
-      "title": "How to Prepare for a Job Interview with AI — The 7-Day Plan",
-      "url": "https://www.youtube.com/shorts/kmhnPRv_78o",
-      "publishedAt": "2026-11-28T12:19:37.000Z",
-      "summary": "The same job answer scored 2 out of 10. Then one number took it to 9 out of 10. 63% of job seekers have already been interviewed by an AI. Watch the full video: https://youtu.be/gbOUi_xmzzE…",
-      "source": "YouTube",
-      "image": "https://i4.ytimg.com/vi/kmhnPRv_78o/hqdefault.jpg",
-      "videoId": "kmhnPRv_78o"
-    },
-    {
-      "id": "redcircle-73969bfa-b93f-4d12-8b6f-f9c7d0068219",
-      "type": "podcast",
-      "title": "How to Write a Resume with AI — The Rules That Actually Work",
-      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/58ca79e2-7da3-438c-9236-672e27ff206c",
-      "publishedAt": "2026-11-27T13:06:08.000Z",
-      "summary": "How to write a resume with AI? 1 in 4 people who let AI write most of their resume lost a job over something on it (Novoresume 2026). But the same data has a hopeful side: AI used as an…",
-      "source": "RedCircle",
-      "image": "https://media.redcircle.com/images/2026/11/27/13/bc719898-4972-4781-b8c6-f2e087c6ecac_podcast-cover.jpg",
-      "audio": "https://audio4.redcircle.com/episodes/58ca79e2-7da3-438c-9236-672e27ff206c/stream.mp3",
-      "duration": "3998"
-    },
-    {
-      "id": "substack-https://paragonaimag.substack.com/p/episode-5-how-to-write-a-resume-with",
-      "type": "article",
-      "title": "Episode 5: How to Write a Resume with AI — The Rules That Actually Work",
-      "url": "https://paragonaimag.substack.com/p/episode-5-how-to-write-a-resume-with",
-      "publishedAt": "2026-11-27T12:31:30.000Z",
-      "summary": "Welcome back to Series 5 of Paragon AI MAG: “AI, Your Job and Your Money”. Today, the resume itself. 1 in 4 people who let AI write most of their resume lost a job over something on it —…",
-      "source": "Substack",
-      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/Cf10yPTG2Tg"
-    },
-    {
-      "id": "youtube-o28r_oFLA1U",
-      "type": "video",
-      "title": "1 IN 4 LOST A JOB.",
-      "url": "https://www.youtube.com/shorts/o28r_oFLA1U",
-      "publishedAt": "2026-11-27T12:18:38.000Z",
-      "summary": "1 in 4 people who let AI write most of their resume lost a job over something on it (Novoresume 2026). AI is a great editor and a terrible liar. The 10-minute rebuild is in the full video…",
-      "source": "YouTube",
-      "image": "https://i4.ytimg.com/vi/o28r_oFLA1U/hqdefault.jpg",
-      "videoId": "o28r_oFLA1U"
     }
   ]
 }
