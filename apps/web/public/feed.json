@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T20:49:03.808Z",
+  "updatedAt": "2026-12-05T07:43:23.762Z",
   "items": [
     {
       "id": "redcircle-d418d7b6-4d73-433d-8307-dec2d8cf5e90",
@@ -12,6 +12,16 @@
       "image": "https://media.redcircle.com/images/2026/12/4/13/e1b43023-e453-44bc-b367-6311814bbecd_podcast-cover.jpg",
       "audio": "https://audio4.redcircle.com/episodes/eaf62b74-eca5-460e-9aae-1374a0cf898f/stream.mp3",
       "duration": "2859"
+    },
+    {
+      "id": "substack-https://paragonaimag.substack.com/p/how-to-tell-if-an-image-is-ai-generated",
+      "type": "article",
+      "title": "How to Tell If an Image Is AI-Generated",
+      "url": "https://paragonaimag.substack.com/p/how-to-tell-if-an-image-is-ai-generated",
+      "publishedAt": "2026-12-04T12:41:30.000Z",
+      "summary": "Series 7 “AI Explained in Plain Words”, Episode 3 You absolutely cannot tell anymore. In a real test, people told real photos from AI images correctly only 54% of the time — barely better…",
+      "source": "Substack",
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/tkldsxa7AiE"
     },
     {
       "id": "youtube-Ij5GqK4GiUc",
@@ -37,6 +47,16 @@
       "duration": "3393"
     },
     {
+      "id": "substack-https://paragonaimag.substack.com/p/ai-vs-machine-learning-vs-deep-learning-fca",
+      "type": "article",
+      "title": "AI vs Machine Learning vs Deep Learning — Finally Clear",
+      "url": "https://paragonaimag.substack.com/p/ai-vs-machine-learning-vs-deep-learning-fca",
+      "publishedAt": "2026-12-03T12:23:55.000Z",
+      "summary": "https://www.youtube.com/watch?v=h2E19bcWHEs # AI vs Machine Learning vs Deep Learning — Finally Clear *By Paragon AI MAG — Series 7, “AI Explained in Plain Words”, Episode 2* AI is not one…",
+      "source": "Substack",
+      "image": "https://substackcdn.com/image/fetch/$s_!k3hb!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3fe2582c-2ebe-4e9a-b043-ad8ecaf3893d_400x400.png"
+    },
+    {
       "id": "youtube-HxyF-EtMmcw",
       "type": "video",
       "title": "AI vs Machine Learning vs Deep Learning — Finally Clear",
@@ -58,6 +78,16 @@
       "image": "https://media.redcircle.com/images/2026/12/2/13/2f9788ca-a498-4068-906a-795992bf4183_podcast-cover.jpg",
       "audio": "https://audio4.redcircle.com/episodes/4ff03e37-97af-49b0-947d-be8a80a1cea3/stream.mp3",
       "duration": "2876"
+    },
+    {
+      "id": "substack-https://paragonaimag.substack.com/p/what-is-an-ai-agent-the-real-difference",
+      "type": "article",
+      "title": "What Is an AI Agent? The Real Difference Between Chatting and Acting",
+      "url": "https://paragonaimag.substack.com/p/what-is-an-ai-agent-the-real-difference",
+      "publishedAt": "2026-12-02T12:24:46.000Z",
+      "summary": "Series 7, “AI Explained in Plain Words”, Episode 1. Watch the video on YouTube and listen to the full conversation on the Paragon AI MAG podcast . A chatbot answers your question. An agent…",
+      "source": "Substack",
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/QFEaKmw0TdI"
     },
     {
       "id": "youtube-4l2cDYBY-qI",
@@ -234,36 +264,6 @@
       "source": "YouTube",
       "image": "https://i4.ytimg.com/vi/o28r_oFLA1U/hqdefault.jpg",
       "videoId": "o28r_oFLA1U"
-    },
-    {
-      "id": "substack-https://paragonaimag.substack.com/p/episode-4-how-to-use-ai-to-get-a",
-      "type": "article",
-      "title": "Episode 4: How to Use AI to Get a Job in 2026 — What Actually Works",
-      "url": "https://paragonaimag.substack.com/p/episode-4-how-to-use-ai-to-get-a",
-      "publishedAt": "2026-11-26T12:29:15.000Z",
-      "summary": "Welcome back to Series 5 of Paragon AI MAG: ‘AI, Your Job and Your Money’. Today, the cold reality of automated job applications. A programmer let a bot submit 5,000 applications and walked…",
-      "source": "Substack",
-      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/J5-0lD4Hw5s"
-    },
-    {
-      "id": "substack-https://paragonaimag.substack.com/p/which-jobs-are-safe-from-ai-what",
-      "type": "article",
-      "title": "Which Jobs Are Safe from AI? What the Data Actually Says",
-      "url": "https://paragonaimag.substack.com/p/which-jobs-are-safe-from-ai-what",
-      "publishedAt": "2026-11-25T13:02:00.000Z",
-      "summary": "# Which Jobs Are Safe from AI? What the Data Actually Says *Paragon AI MAG — Series 5, “AI, Your Job and Your Money”, Episode 3. Verdict: 🟢 CLEARED with a condition — “Safe is a mix, not a…",
-      "source": "Substack",
-      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/4MGTQFe_PmQ"
-    },
-    {
-      "id": "substack-https://paragonaimag.substack.com/p/how-ai-search-works-and-why-nobody",
-      "type": "article",
-      "title": "How AI Search Works — And Why Nobody Clicks Anymore",
-      "url": "https://paragonaimag.substack.com/p/how-ai-search-works-and-why-nobody",
-      "publishedAt": "2026-11-22T12:30:57.000Z",
-      "summary": "More than two in three US Google searches now end on the results page, with nobody clicking anything. In today’s deep dive we unpack the machine behind it: the five-step pipeline of crawl,…",
-      "source": "Substack",
-      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/QyStmo6Apk0"
     }
   ]
 }
