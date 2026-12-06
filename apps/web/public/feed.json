@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-06T07:28:35.504Z",
+  "updatedAt": "2026-12-06T20:29:15.675Z",
   "items": [
+    {
+      "id": "redcircle-968835f1-d22d-4031-ba88-7f26c2cffb16",
+      "type": "podcast",
+      "title": "How to Write a Good Prompt for ChatGPT: 5-Part Formula",
+      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/21b32979-7cf9-4871-bc45-967ff81ef384",
+      "publishedAt": "2026-12-06T13:16:40.000Z",
+      "summary": "Paragon AI MAG — Plain words. Verified data. No hype. Follow Paragon AI MAG so you never miss an episode. One example in your prompt can lift accuracy by more than half — and the second…",
+      "source": "RedCircle",
+      "image": "https://media.redcircle.com/images/2026/12/6/13/97c584d5-3650-409b-8b31-0df319c9d7b2_podcast-cover.jpg",
+      "audio": "https://audio4.redcircle.com/episodes/21b32979-7cf9-4871-bc45-967ff81ef384/stream.mp3",
+      "duration": "3442"
+    },
+    {
+      "id": "youtube-LeYn40UBzpY",
+      "type": "video",
+      "title": "How to Write a Good Prompt for ChatGPT",
+      "url": "https://www.youtube.com/watch?v=LeYn40UBzpY",
+      "publishedAt": "2026-12-06T12:23:36.000Z",
+      "summary": "The full episode covers the whole topic — watch it here: https://youtu.be/n3fpdi0o718",
+      "source": "YouTube",
+      "image": "https://i1.ytimg.com/vi/LeYn40UBzpY/hqdefault.jpg",
+      "videoId": "LeYn40UBzpY"
+    },
+    {
+      "id": "youtube-DT0dQPt469w",
+      "type": "video",
+      "title": "How to Write a Good Prompt for ChatGPT: 5-Part Formula",
+      "url": "https://www.youtube.com/shorts/DT0dQPt469w",
+      "publishedAt": "2026-12-06T12:20:56.000Z",
+      "summary": "One example lifts accuracy by +55.9%. The second adds just +3.1%. The full 5-part prompt formula is in today's Paragon AI MAG episode — watch it here: https://youtu.be/n3fpdi0o718. Follow…",
+      "source": "YouTube",
+      "image": "https://i1.ytimg.com/vi/DT0dQPt469w/hqdefault.jpg",
+      "videoId": "DT0dQPt469w"
+    },
     {
       "id": "redcircle-26637cc7-b577-4381-ba0d-227bba32e6db",
       "type": "podcast",
@@ -200,17 +234,6 @@
       "duration": "2693"
     },
     {
-      "id": "youtube-lInmZWUq7UU",
-      "type": "video",
-      "title": "How to Create a LinkedIn Profile with AI — Without Sounding Like a Robot",
-      "url": "https://www.youtube.com/shorts/lInmZWUq7UU",
-      "publishedAt": "2026-11-30T12:19:00.000Z",
-      "summary": "88% of hiring managers say they can tell when AI wrote your LinkedIn profile. In a blind test, only 18% actually could. Here is the 30-minute method to build a profile recruiters actually…",
-      "source": "YouTube",
-      "image": "https://i1.ytimg.com/vi/lInmZWUq7UU/hqdefault.jpg",
-      "videoId": "lInmZWUq7UU"
-    },
-    {
       "id": "redcircle-2b6a312a-8c7d-49b5-9120-8fc467ab4544",
       "type": "podcast",
       "title": "How to Write a Cover Letter with AI — Without Sounding Like a Robot (Series 6, Episode 2)",
@@ -231,29 +254,6 @@
       "summary": "In a blind test, 82% of hiring managers could not tell which cover letters ChatGPT wrote — yet 88% say they can spot AI. In today’s episode: the dead words that give a letter away, the…",
       "source": "Substack",
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/Sf-1NRh_FrE"
-    },
-    {
-      "id": "youtube-3ubnx8-Dkuk",
-      "type": "video",
-      "title": "How to Write a Cover Letter with AI — Without Sounding Like a Robot",
-      "url": "https://www.youtube.com/shorts/3ubnx8-Dkuk",
-      "publishedAt": "2026-11-29T12:18:34.000Z",
-      "summary": "82% of hiring managers couldn't spot ChatGPT cover letters in a blind test, but 88% claim they can. Here is why your AI cover letter gets rejected — and how to fix it in 30 minutes. Watch…",
-      "source": "YouTube",
-      "image": "https://i4.ytimg.com/vi/3ubnx8-Dkuk/hqdefault.jpg",
-      "videoId": "3ubnx8-Dkuk"
-    },
-    {
-      "id": "redcircle-8258d8c5-a5eb-4bac-bb4b-24d5eea78d3b",
-      "type": "podcast",
-      "title": "How to Prepare for a Job Interview with AI — The 7-Day Plan",
-      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/6d3a8554-fad2-4661-842b-3cc7a3ca0544",
-      "publishedAt": "2026-11-28T13:04:28.000Z",
-      "summary": "How to prepare for a job interview with AI? The same job answer scored 2 out of 10 — then one number took it to 9 out of 10. In this episode of Paragon AI MAG (Series 6, Episode 1) the…",
-      "source": "RedCircle",
-      "image": "https://media.redcircle.com/images/2026/11/28/13/0efa2d9f-7ced-403b-9970-facb3cff54a6_podcast-cover.jpg",
-      "audio": "https://audio4.redcircle.com/episodes/6d3a8554-fad2-4661-842b-3cc7a3ca0544/stream.mp3",
-      "duration": "3374"
     },
     {
       "id": "substack-https://paragonaimag.substack.com/p/how-to-prepare-for-a-job-interview",
