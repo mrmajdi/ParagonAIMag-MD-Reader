@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-08T01:58:11.848Z",
+  "updatedAt": "2026-12-09T11:17:13.518Z",
   "items": [
+    {
+      "id": "redcircle-2dc190a4-696d-4fe7-bac8-149f89e3ca51",
+      "type": "podcast",
+      "title": "How to Build Your Own ChatGPT — Before Dec 11",
+      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/ca9147cf-a273-41a5-97bf-14257c0e35a3",
+      "publishedAt": "2026-12-08T13:26:41.000Z",
+      "summary": "OpenAI is deleting custom GPTs on December 11 — and more than 3 million were built in two months. In this episode of Paragon AI MAG, we show the three real paths left: the 10-minute ChatGPT…",
+      "source": "RedCircle",
+      "image": "https://media.redcircle.com/images/2026/12/8/13/2c59faf5-57b4-4ed7-a7a5-59c58ff68f11_podcast-cover.jpg",
+      "audio": "https://audio4.redcircle.com/episodes/ca9147cf-a273-41a5-97bf-14257c0e35a3/stream.mp3",
+      "duration": "2513"
+    },
+    {
+      "id": "substack-https://paragonaimag.substack.com/p/how-to-build-your-own-chatgpt-before",
+      "type": "article",
+      "title": "How to Build Your Own ChatGPT — Before Dec 11",
+      "url": "https://paragonaimag.substack.com/p/how-to-build-your-own-chatgpt-before",
+      "publishedAt": "2026-12-08T13:00:22.000Z",
+      "summary": "Series 7, Episode 7, “AI Explained in Plain Words” Verdict: WATCHING. Build one for yourself — it takes 10 minutes and it works. Don’t build one to sell — the publish-and-earn path is…",
+      "source": "Substack",
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/Ml77-DQtjfs"
+    },
+    {
+      "id": "youtube-XtmccEXrwIs",
+      "type": "video",
+      "title": "How to Build Your Own ChatGPT — Before Dec 11",
+      "url": "https://www.youtube.com/shorts/XtmccEXrwIs",
+      "publishedAt": "2026-12-08T12:51:12.000Z",
+      "summary": "OpenAI is deleting custom GPTs on December 11. The rebuild takes about 10 minutes and it's free. The full episode is in today's Paragon AI MAG video — watch it here:…",
+      "source": "YouTube",
+      "image": "https://i1.ytimg.com/vi/XtmccEXrwIs/hqdefault.jpg",
+      "videoId": "XtmccEXrwIs"
+    },
     {
       "id": "redcircle-968835f1-d22d-4031-ba88-7f26c2cffb16",
       "type": "podcast",
@@ -12,6 +45,16 @@
       "image": "https://media.redcircle.com/images/2026/12/6/13/97c584d5-3650-409b-8b31-0df319c9d7b2_podcast-cover.jpg",
       "audio": "https://audio4.redcircle.com/episodes/21b32979-7cf9-4871-bc45-967ff81ef384/stream.mp3",
       "duration": "3442"
+    },
+    {
+      "id": "substack-https://paragonaimag.substack.com/p/how-to-write-a-good-prompt-for-chatgpt",
+      "type": "article",
+      "title": "How to Write a Good Prompt for ChatGPT: 5-Part Formula",
+      "url": "https://paragonaimag.substack.com/p/how-to-write-a-good-prompt-for-chatgpt",
+      "publishedAt": "2026-12-06T12:33:38.000Z",
+      "summary": "https://youtu.be/n3fpdi0o718 *By Paragon AI MAG — Series 7, Episode 5, “AI Explained in Plain Words”* **Verdict: CLEARED.** Prompt engineering produces measurable, substantial performance…",
+      "source": "Substack",
+      "image": "https://substackcdn.com/image/fetch/$s_!k3hb!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3fe2582c-2ebe-4e9a-b043-ad8ecaf3893d_400x400.png"
     },
     {
       "id": "youtube-LeYn40UBzpY",
@@ -201,17 +244,6 @@
       "image": "https://substackcdn.com/image/fetch/$s_!k3hb!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3fe2582c-2ebe-4e9a-b043-ad8ecaf3893d_400x400.png"
     },
     {
-      "id": "youtube-IzZFYE2WC2M",
-      "type": "video",
-      "title": "How to Negotiate a Job Offer — With AI as Your Coach",
-      "url": "https://www.youtube.com/shorts/IzZFYE2WC2M",
-      "publishedAt": "2026-12-01T12:17:45.000Z",
-      "summary": "https://youtu.be/Fs_SHXFDpAA Full video: How to Negotiate a Job Offer — With AI as Your Coach | Paragon AI MAG",
-      "source": "YouTube",
-      "image": "https://i2.ytimg.com/vi/IzZFYE2WC2M/hqdefault.jpg",
-      "videoId": "IzZFYE2WC2M"
-    },
-    {
       "id": "substack-https://paragonaimag.substack.com/p/how-to-create-a-linkedin-profile",
       "type": "article",
       "title": "How to Create a LinkedIn Profile with AI — Without Sounding Like a Robot",
@@ -232,38 +264,6 @@
       "image": "https://media.redcircle.com/images/2026/11/30/12/dacde290-5394-4143-90fd-43e8c82b67ed_podcast-cover.jpg",
       "audio": "https://audio4.redcircle.com/episodes/42943ef8-e1ba-4bd7-9f05-b312a88ede95/stream.mp3",
       "duration": "2693"
-    },
-    {
-      "id": "redcircle-2b6a312a-8c7d-49b5-9120-8fc467ab4544",
-      "type": "podcast",
-      "title": "How to Write a Cover Letter with AI — Without Sounding Like a Robot (Series 6, Episode 2)",
-      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/e33355d2-b8e9-43ed-b595-d71290171089",
-      "publishedAt": "2026-11-29T13:13:01.000Z",
-      "summary": "How to write a cover letter with AI — without sounding like a robot. In a blind test, 82% of hiring managers could not tell which cover letters ChatGPT wrote — but 88% of them say they can.…",
-      "source": "RedCircle",
-      "image": "https://media.redcircle.com/images/2026/11/29/13/f39c0c78-d523-4ba8-b292-155b0549f4ce_podcast-cover.jpg",
-      "audio": "https://audio4.redcircle.com/episodes/e33355d2-b8e9-43ed-b595-d71290171089/stream.mp3",
-      "duration": "2361"
-    },
-    {
-      "id": "substack-https://paragonaimag.substack.com/p/how-to-write-a-cover-letter-with",
-      "type": "article",
-      "title": "How to Write a Cover Letter with AI — Without Sounding Like a Robot",
-      "url": "https://paragonaimag.substack.com/p/how-to-write-a-cover-letter-with",
-      "publishedAt": "2026-11-29T12:26:22.000Z",
-      "summary": "In a blind test, 82% of hiring managers could not tell which cover letters ChatGPT wrote — yet 88% say they can spot AI. In today’s episode: the dead words that give a letter away, the…",
-      "source": "Substack",
-      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/Sf-1NRh_FrE"
-    },
-    {
-      "id": "substack-https://paragonaimag.substack.com/p/how-to-prepare-for-a-job-interview",
-      "type": "article",
-      "title": "How to Prepare for a Job Interview with AI — The 7-Day Plan",
-      "url": "https://paragonaimag.substack.com/p/how-to-prepare-for-a-job-interview",
-      "publishedAt": "2026-11-28T12:27:20.000Z",
-      "summary": "Your next interviewer may not be a person at all. In today’s episode: what the AI interviewer actually scores, the free mock setup, and the 7-day plan. Subscribe free to Paragon AI MAG for…",
-      "source": "Substack",
-      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/gbOUi_xmzzE"
     }
   ]
 }
