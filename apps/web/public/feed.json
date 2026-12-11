@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-10T22:37:54.211Z",
+  "updatedAt": "2026-12-11T15:01:28.502Z",
   "items": [
+    {
+      "id": "redcircle-3f7624ad-73c5-4ab4-92ba-d9a66ef7b92c",
+      "type": "podcast",
+      "title": "How to Write a Good Prompt for ChatGPT",
+      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/9b82af71-9de4-412e-9eb8-5a824bbf07c2",
+      "publishedAt": "2026-12-11T12:50:02.000Z",
+      "summary": "Paragon AI MAG — AI Explained in Plain Words.Follow Paragon AI MAG so you never miss an episode.Adding the words \"let's think step by step\" once raised an AI's maths score from 17.7 percent…",
+      "source": "RedCircle",
+      "image": "https://media.redcircle.com/images/2026/12/11/12/9b351048-e3c2-45a8-a8c1-92457b1abb4c_podcast-cover.jpg",
+      "audio": "https://audio4.redcircle.com/episodes/9b82af71-9de4-412e-9eb8-5a824bbf07c2/stream.mp3",
+      "duration": "2411"
+    },
+    {
+      "id": "youtube-gRBlZ8yaUyY",
+      "type": "video",
+      "title": "How to Write a Good Prompt for ChatGPT",
+      "url": "https://www.youtube.com/shorts/gRBlZ8yaUyY",
+      "publishedAt": "2026-12-11T12:25:57.000Z",
+      "summary": "One sentence took an AI from 17.7% to 78.7% correct. The full five-part prompt formula is in the long video 👉 https://youtu.be/xiNI_J5xwkg Follow Paragon AI MAG for a new tested AI formula…",
+      "source": "YouTube",
+      "image": "https://i4.ytimg.com/vi/gRBlZ8yaUyY/hqdefault.jpg",
+      "videoId": "gRBlZ8yaUyY"
+    },
     {
       "id": "redcircle-2dc190a4-696d-4fe7-bac8-149f89e3ca51",
       "type": "podcast",
@@ -55,17 +78,6 @@
       "summary": "https://youtu.be/n3fpdi0o718 *By Paragon AI MAG — Series 7, Episode 5, “AI Explained in Plain Words”* **Verdict: CLEARED.** Prompt engineering produces measurable, substantial performance…",
       "source": "Substack",
       "image": "https://substackcdn.com/image/fetch/$s_!k3hb!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3fe2582c-2ebe-4e9a-b043-ad8ecaf3893d_400x400.png"
-    },
-    {
-      "id": "youtube-LeYn40UBzpY",
-      "type": "video",
-      "title": "How to Write a Good Prompt for ChatGPT",
-      "url": "https://www.youtube.com/watch?v=LeYn40UBzpY",
-      "publishedAt": "2026-12-06T12:23:36.000Z",
-      "summary": "The full episode covers the whole topic — watch it here: https://youtu.be/n3fpdi0o718",
-      "source": "YouTube",
-      "image": "https://i1.ytimg.com/vi/LeYn40UBzpY/hqdefault.jpg",
-      "videoId": "LeYn40UBzpY"
     },
     {
       "id": "youtube-DT0dQPt469w",
@@ -252,18 +264,6 @@
       "summary": "A complete LinkedIn profile gets 40 times more opportunities than an incomplete one — LinkedIn’s own number. But LinkedIn’s own AI now reads your profile before any recruiter does. In…",
       "source": "Substack",
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/5BYbUaBi1qo"
-    },
-    {
-      "id": "redcircle-3cc0ece8-4ab8-4b3b-adbf-527b6c9faf75",
-      "type": "podcast",
-      "title": "How to Create a LinkedIn Profile with AI — Without Sounding Like a Robot",
-      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/42943ef8-e1ba-4bd7-9f05-b312a88ede95",
-      "publishedAt": "2026-11-30T12:43:03.000Z",
-      "summary": "Paragon AI MAGHow to create a LinkedIn profile with AI — without sounding like a robot. A complete LinkedIn profile gets 40 times more opportunities than an incomplete one — that is…",
-      "source": "RedCircle",
-      "image": "https://media.redcircle.com/images/2026/11/30/12/dacde290-5394-4143-90fd-43e8c82b67ed_podcast-cover.jpg",
-      "audio": "https://audio4.redcircle.com/episodes/42943ef8-e1ba-4bd7-9f05-b312a88ede95/stream.mp3",
-      "duration": "2693"
     }
   ]
 }
