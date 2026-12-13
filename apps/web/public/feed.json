@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-12T09:31:52.871Z",
+  "updatedAt": "2026-12-13T04:23:18.398Z",
   "items": [
+    {
+      "id": "redcircle-734161ba-6c3c-4054-ac8c-ed4e71951788",
+      "type": "podcast",
+      "title": "How to Learn AI: The 90-Day Plan",
+      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/0d341ca6-8c37-4ae9-b8ab-3a2dde0d0949",
+      "publishedAt": "2026-12-12T12:40:47.000Z",
+      "summary": "Paragon AI MAG — Jobs that require AI skills offered 56 percent higher pay in job ads, double the premium of one year earlier. Paragon AI MAG goes deep on the two roads to learn AI, the…",
+      "source": "RedCircle",
+      "image": "https://media.redcircle.com/images/2026/12/12/12/e18e1502-d7ff-4870-8679-c02d4a04f31d_podcast-cover.jpg",
+      "audio": "https://audio4.redcircle.com/episodes/0d341ca6-8c37-4ae9-b8ab-3a2dde0d0949/stream.mp3",
+      "duration": "2577"
+    },
+    {
+      "id": "youtube-V--GO5QffQM",
+      "type": "video",
+      "title": "Jobs requiring AI skills offered 56% higher pay in job ads #LearnAI #AI",
+      "url": "https://www.youtube.com/shorts/V--GO5QffQM",
+      "publishedAt": "2026-12-12T12:21:50.000Z",
+      "summary": "Jobs requiring AI skills offered 56% higher pay in job ads. Two roads to learn AI — one takes weeks, one takes a year. The full 90-day plan is in the long video 👉…",
+      "source": "YouTube",
+      "image": "https://i3.ytimg.com/vi/V--GO5QffQM/hqdefault.jpg",
+      "videoId": "V--GO5QffQM"
+    },
+    {
+      "id": "youtube-W36-J-8EM44",
+      "type": "video",
+      "title": "How to Learn AI: The 90-Day Plan",
+      "url": "https://www.youtube.com/watch?v=W36-J-8EM44",
+      "publishedAt": "2026-12-12T12:19:36.000Z",
+      "summary": "How to learn AI: jobs that require AI skills offered 56 percent higher pay in job ads, double the premium of just one year earlier (PwC, close to one billion job ads). Here is the honest…",
+      "source": "YouTube",
+      "image": "https://i4.ytimg.com/vi/W36-J-8EM44/hqdefault.jpg",
+      "videoId": "W36-J-8EM44"
+    },
     {
       "id": "redcircle-3f7624ad-73c5-4ab4-92ba-d9a66ef7b92c",
       "type": "podcast",
@@ -190,17 +224,6 @@
       "image": "https://substackcdn.com/image/fetch/$s_!k3hb!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3fe2582c-2ebe-4e9a-b043-ad8ecaf3893d_400x400.png"
     },
     {
-      "id": "youtube-HxyF-EtMmcw",
-      "type": "video",
-      "title": "AI vs Machine Learning vs Deep Learning — Finally Clear",
-      "url": "https://www.youtube.com/shorts/HxyF-EtMmcw",
-      "publishedAt": "2026-12-03T12:16:45.000Z",
-      "summary": "AI is not one thing. It is four things, nested like dolls — and companies count on you not knowing which is which. If it predicts, it's machine learning. If it creates, it's generative. If…",
-      "source": "YouTube",
-      "image": "https://i1.ytimg.com/vi/HxyF-EtMmcw/hqdefault.jpg",
-      "videoId": "HxyF-EtMmcw"
-    },
-    {
       "id": "redcircle-a89eebdd-5293-4033-aa25-7e3e27b2845e",
       "type": "podcast",
       "title": "What Is an AI Agent? The AI That Does the Job, Not Just Talks",
@@ -221,29 +244,6 @@
       "summary": "Series 7, “AI Explained in Plain Words”, Episode 1. Watch the video on YouTube and listen to the full conversation on the Paragon AI MAG podcast . A chatbot answers your question. An agent…",
       "source": "Substack",
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/QFEaKmw0TdI"
-    },
-    {
-      "id": "youtube-4l2cDYBY-qI",
-      "type": "video",
-      "title": "What Is an AI Agent? The AI That Does the Job, Not Just Talks",
-      "url": "https://www.youtube.com/shorts/4l2cDYBY-qI",
-      "publishedAt": "2026-12-02T12:15:53.000Z",
-      "summary": "A chatbot answers your question. An agent finishes the job — and in the biggest public test, every AI agent could be tricked. 272,000 attacks. 8,648 got through. Every model fell for it.…",
-      "source": "YouTube",
-      "image": "https://i1.ytimg.com/vi/4l2cDYBY-qI/hqdefault.jpg",
-      "videoId": "4l2cDYBY-qI"
-    },
-    {
-      "id": "redcircle-dc158d69-75df-4858-97b0-b6848cb5e450",
-      "type": "podcast",
-      "title": "How to Negotiate a Job Offer — With AI as Your Coach",
-      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/9492ba07-8f79-4595-af58-f261f45ddda9",
-      "publishedAt": "2026-12-01T13:15:24.000Z",
-      "summary": "Paragon AI MAG — See AI's next breakthrough, before it changes everything. How to negotiate a job offer — with AI as your coach, not your calculator. The average person who negotiates walks…",
-      "source": "RedCircle",
-      "image": "https://media.redcircle.com/images/2026/12/1/13/fe03e014-e278-4b63-8eb9-b37d9bdcd984_podcast-cover.jpg",
-      "audio": "https://audio4.redcircle.com/episodes/9492ba07-8f79-4595-af58-f261f45ddda9/stream.mp3",
-      "duration": "2835"
     },
     {
       "id": "substack-https://paragonaimag.substack.com/p/how-to-negotiate-a-job-offer-with",
