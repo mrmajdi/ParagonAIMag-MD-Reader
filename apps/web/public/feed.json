@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-13T21:30:03.986Z",
+  "updatedAt": "2026-12-14T13:59:55.124Z",
   "items": [
+    {
+      "id": "redcircle-f49f8225-9191-4949-9714-f0c3ce0588d1",
+      "type": "podcast",
+      "title": "How to Detect AI Text: The 61% Trap",
+      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/3bc61aad-1dc1-4a98-b146-0f70994ce4c2",
+      "publishedAt": "2026-12-14T12:50:36.000Z",
+      "summary": "Paragon AI MAG — How to Detect AI Text: The 61% Trap. Follow Paragon AI MAG so you never miss an episode. How to detect AI text without accusing the wrong person — the 61% trap,…",
+      "source": "RedCircle",
+      "image": "https://media.redcircle.com/images/2026/12/14/12/aa56cc08-f0d7-4f6a-ad27-d6b3a3afaf91_podcast-cover.jpg",
+      "audio": "https://audio4.redcircle.com/episodes/3bc61aad-1dc1-4a98-b146-0f70994ce4c2/stream.mp3",
+      "duration": "2740"
+    },
+    {
+      "id": "youtube-LnNOcaAksUs",
+      "type": "video",
+      "title": "Which Jobs Will AI Replace First? | Paragon AI MAG",
+      "url": "https://www.youtube.com/shorts/LnNOcaAksUs",
+      "publishedAt": "2026-12-14T12:23:54.000Z",
+      "summary": "Programmers have the highest AI exposure of 756 jobs measured — 75% of their daily tasks. Which jobs go first? The full ranking is in the Paragon AI MAG video 👇 Follow Paragon AI MAG for…",
+      "source": "YouTube",
+      "image": "https://i1.ytimg.com/vi/LnNOcaAksUs/hqdefault.jpg",
+      "videoId": "LnNOcaAksUs"
+    },
+    {
+      "id": "youtube-6Q5U5jWZV9s",
+      "type": "video",
+      "title": "How to Detect AI Text: The 61% Trap",
+      "url": "https://www.youtube.com/shorts/6Q5U5jWZV9s",
+      "publishedAt": "2026-12-14T12:21:10.000Z",
+      "summary": "61% of these human essays were flagged as AI. A detector score is a question, not a verdict. Full 4-step check in today's Paragon AI MAG video 👇 https://youtu.be/u74Uatr63hU Follow Paragon…",
+      "source": "YouTube",
+      "image": "https://i3.ytimg.com/vi/6Q5U5jWZV9s/hqdefault.jpg",
+      "videoId": "6Q5U5jWZV9s"
+    },
     {
       "id": "redcircle-cd54d9c5-9e8f-42c3-b461-7519acf00ab1",
       "type": "podcast",
@@ -126,17 +160,6 @@
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/Ml77-DQtjfs"
     },
     {
-      "id": "youtube-XtmccEXrwIs",
-      "type": "video",
-      "title": "How to Build Your Own ChatGPT — Before Dec 11",
-      "url": "https://www.youtube.com/shorts/XtmccEXrwIs",
-      "publishedAt": "2026-12-08T12:51:12.000Z",
-      "summary": "OpenAI is deleting custom GPTs on December 11. The rebuild takes about 10 minutes and it's free. The full episode is in today's Paragon AI MAG video — watch it here:…",
-      "source": "YouTube",
-      "image": "https://i1.ytimg.com/vi/XtmccEXrwIs/hqdefault.jpg",
-      "videoId": "XtmccEXrwIs"
-    },
-    {
       "id": "redcircle-968835f1-d22d-4031-ba88-7f26c2cffb16",
       "type": "podcast",
       "title": "How to Write a Good Prompt for ChatGPT: 5-Part Formula",
@@ -157,17 +180,6 @@
       "summary": "https://youtu.be/n3fpdi0o718 *By Paragon AI MAG — Series 7, Episode 5, “AI Explained in Plain Words”* **Verdict: CLEARED.** Prompt engineering produces measurable, substantial performance…",
       "source": "Substack",
       "image": "https://substackcdn.com/image/fetch/$s_!k3hb!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3fe2582c-2ebe-4e9a-b043-ad8ecaf3893d_400x400.png"
-    },
-    {
-      "id": "youtube-DT0dQPt469w",
-      "type": "video",
-      "title": "How to Write a Good Prompt for ChatGPT: 5-Part Formula",
-      "url": "https://www.youtube.com/shorts/DT0dQPt469w",
-      "publishedAt": "2026-12-06T12:20:56.000Z",
-      "summary": "One example lifts accuracy by +55.9%. The second adds just +3.1%. The full 5-part prompt formula is in today's Paragon AI MAG episode — watch it here: https://youtu.be/n3fpdi0o718. Follow…",
-      "source": "YouTube",
-      "image": "https://i1.ytimg.com/vi/DT0dQPt469w/hqdefault.jpg",
-      "videoId": "DT0dQPt469w"
     },
     {
       "id": "redcircle-26637cc7-b577-4381-ba0d-227bba32e6db",
@@ -212,18 +224,6 @@
       "summary": "Series 7 “AI Explained in Plain Words”, Episode 3 You absolutely cannot tell anymore. In a real test, people told real photos from AI images correctly only 54% of the time — barely better…",
       "source": "Substack",
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/tkldsxa7AiE"
-    },
-    {
-      "id": "redcircle-c26f8e9d-6208-4528-b181-5e1808290962",
-      "type": "podcast",
-      "title": "AI vs Machine Learning vs Deep Learning — Finally Clear",
-      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/3ad9a88b-5ca5-47fd-b797-648be993469e",
-      "publishedAt": "2026-12-03T12:56:54.000Z",
-      "summary": "AI is not one thing. It is four things, nested like dolls. — and companies count on you not knowing which is which. In this episode: the 70-year story from Turing's question in 1950 to…",
-      "source": "RedCircle",
-      "image": "https://media.redcircle.com/images/2026/12/3/12/96e8ad39-b610-4e24-88da-012b49618202_podcast-cover.jpg",
-      "audio": "https://audio4.redcircle.com/episodes/3ad9a88b-5ca5-47fd-b797-648be993469e/stream.mp3",
-      "duration": "3393"
     },
     {
       "id": "substack-https://paragonaimag.substack.com/p/ai-vs-machine-learning-vs-deep-learning-fca",
