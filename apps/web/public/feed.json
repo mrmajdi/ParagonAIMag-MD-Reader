@@ -1,6 +1,51 @@
 {
-  "updatedAt": "2026-12-16T08:31:53.576Z",
+  "updatedAt": "2026-12-16T21:02:14.248Z",
   "items": [
+    {
+      "id": "youtube-5mh4Df6JkdM",
+      "type": "video",
+      "title": "how to use gemini ai",
+      "url": "https://www.youtube.com/watch?v=5mh4Df6JkdM",
+      "publishedAt": "2026-12-16T12:21:20.000Z",
+      "summary": "The short answer, in 90 seconds. Full 7 tricks: https://youtu.be/XPsqtE6CB_g Follow Paragon AI MAG for daily AI guides.",
+      "source": "YouTube",
+      "image": "https://i2.ytimg.com/vi/5mh4Df6JkdM/hqdefault.jpg",
+      "videoId": "5mh4Df6JkdM"
+    },
+    {
+      "id": "youtube-hCBgGiMRJsA",
+      "type": "video",
+      "title": "Google deletes your Gemini Gems tomorrow — save your files tonight",
+      "url": "https://www.youtube.com/shorts/hCBgGiMRJsA",
+      "publishedAt": "2026-12-16T12:18:29.000Z",
+      "summary": "Google deletes your Gemini Gems tomorrow, Dec 17 — and GitHub, audio, video and zip files do NOT transfer. Save them tonight. All 7 tricks in today's Paragon AI MAG video 👇…",
+      "source": "YouTube",
+      "image": "https://i1.ytimg.com/vi/hCBgGiMRJsA/hqdefault.jpg",
+      "videoId": "hCBgGiMRJsA"
+    },
+    {
+      "id": "youtube-XPsqtE6CB_g",
+      "type": "video",
+      "title": "How to Use Gemini AI: 7 Tricks Most People Miss",
+      "url": "https://www.youtube.com/watch?v=XPsqtE6CB_g",
+      "publishedAt": "2026-12-16T12:17:02.000Z",
+      "summary": "How to use Gemini AI properly — not like a search box. Gemini has over one billion monthly users, and tomorrow, December 17, Google deletes every Gem on personal accounts. Some of your…",
+      "source": "YouTube",
+      "image": "https://i1.ytimg.com/vi/XPsqtE6CB_g/hqdefault.jpg",
+      "videoId": "XPsqtE6CB_g"
+    },
+    {
+      "id": "redcircle-d3bc7f7c-2e2a-45dc-8f62-f422f7e21f48",
+      "type": "podcast",
+      "title": "How to Use Gemini AI: 7 Tricks Most People Miss",
+      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/8ba58e65-be4a-43c7-b1d7-3f1406242230",
+      "publishedAt": "2026-12-16T11:31:55.000Z",
+      "summary": "Paragon AI MAG — How to use Gemini AI properly: Deep Research, the @ sign for Gmail and Drive, Canvas, Live, Skills — and the December 17 Gems deletion that can eat your files tonight.…",
+      "source": "RedCircle",
+      "image": "https://media.redcircle.com/images/2026/12/16/12/9507a007-d4d5-4e86-afd0-c626cde2901f_podcast-cover.jpg",
+      "audio": "https://audio4.redcircle.com/episodes/8ba58e65-be4a-43c7-b1d7-3f1406242230/stream.mp3",
+      "duration": "2962"
+    },
     {
       "id": "redcircle-f49f8225-9191-4949-9714-f0c3ce0588d1",
       "type": "podcast",
@@ -93,28 +138,6 @@
       "duration": "2577"
     },
     {
-      "id": "youtube-V--GO5QffQM",
-      "type": "video",
-      "title": "Jobs requiring AI skills offered 56% higher pay in job ads #LearnAI #AI",
-      "url": "https://www.youtube.com/shorts/V--GO5QffQM",
-      "publishedAt": "2026-12-12T12:21:50.000Z",
-      "summary": "Jobs requiring AI skills offered 56% higher pay in job ads. Two roads to learn AI — one takes weeks, one takes a year. The full 90-day plan is in the long video 👉…",
-      "source": "YouTube",
-      "image": "https://i3.ytimg.com/vi/V--GO5QffQM/hqdefault.jpg",
-      "videoId": "V--GO5QffQM"
-    },
-    {
-      "id": "youtube-W36-J-8EM44",
-      "type": "video",
-      "title": "How to Learn AI: The 90-Day Plan",
-      "url": "https://www.youtube.com/watch?v=W36-J-8EM44",
-      "publishedAt": "2026-12-12T12:19:36.000Z",
-      "summary": "How to learn AI: jobs that require AI skills offered 56 percent higher pay in job ads, double the premium of just one year earlier (PwC, close to one billion job ads). Here is the honest…",
-      "source": "YouTube",
-      "image": "https://i4.ytimg.com/vi/W36-J-8EM44/hqdefault.jpg",
-      "videoId": "W36-J-8EM44"
-    },
-    {
       "id": "redcircle-3f7624ad-73c5-4ab4-92ba-d9a66ef7b92c",
       "type": "podcast",
       "title": "How to Write a Good Prompt for ChatGPT",
@@ -125,17 +148,6 @@
       "image": "https://media.redcircle.com/images/2026/12/11/12/9b351048-e3c2-45a8-a8c1-92457b1abb4c_podcast-cover.jpg",
       "audio": "https://audio4.redcircle.com/episodes/9b82af71-9de4-412e-9eb8-5a824bbf07c2/stream.mp3",
       "duration": "2411"
-    },
-    {
-      "id": "youtube-gRBlZ8yaUyY",
-      "type": "video",
-      "title": "How to Write a Good Prompt for ChatGPT",
-      "url": "https://www.youtube.com/shorts/gRBlZ8yaUyY",
-      "publishedAt": "2026-12-11T12:25:57.000Z",
-      "summary": "One sentence took an AI from 17.7% to 78.7% correct. The full five-part prompt formula is in the long video 👉 https://youtu.be/xiNI_J5xwkg Follow Paragon AI MAG for a new tested AI formula…",
-      "source": "YouTube",
-      "image": "https://i4.ytimg.com/vi/gRBlZ8yaUyY/hqdefault.jpg",
-      "videoId": "gRBlZ8yaUyY"
     },
     {
       "id": "redcircle-2dc190a4-696d-4fe7-bac8-149f89e3ca51",
@@ -202,18 +214,6 @@
       "summary": "In today’s Paragon AI MAG episode: why AI hallucinates. Prompt tricks cut errors by only 5–15%. Grounding — connecting the model to real documents and live search — cuts them by 75–90%.…",
       "source": "Substack",
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/hou7ejHHscQ"
-    },
-    {
-      "id": "redcircle-d418d7b6-4d73-433d-8307-dec2d8cf5e90",
-      "type": "podcast",
-      "title": "How to Tell If an Image Is AI-Generated",
-      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/eaf62b74-eca5-460e-9aae-1374a0cf898f",
-      "publishedAt": "2026-12-04T13:31:01.000Z",
-      "summary": "Paragon AI MAG — one video and one podcast episode every day. Follow Paragon AI MAG so you never miss an episode. You absolutely cannot tell anymore. In a real test, people told real photos…",
-      "source": "RedCircle",
-      "image": "https://media.redcircle.com/images/2026/12/4/13/e1b43023-e453-44bc-b367-6311814bbecd_podcast-cover.jpg",
-      "audio": "https://audio4.redcircle.com/episodes/eaf62b74-eca5-460e-9aae-1374a0cf898f/stream.mp3",
-      "duration": "2859"
     },
     {
       "id": "substack-https://paragonaimag.substack.com/p/how-to-tell-if-an-image-is-ai-generated",
