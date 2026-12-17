@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-17T05:48:59.838Z",
+  "updatedAt": "2026-12-17T12:59:31.931Z",
   "items": [
+    {
+      "id": "youtube-d7ow5zeNwx4",
+      "type": "video",
+      "title": "A complete LinkedIn profile gets 40x more opportunities",
+      "url": "https://www.youtube.com/shorts/d7ow5zeNwx4",
+      "publishedAt": "2026-12-17T12:37:07.000Z",
+      "summary": "A complete LinkedIn profile gets 40x more opportunities — and your first reader is LinkedIn's own AI. The full 30-minute method is in the Paragon AI MAG video 👇…",
+      "source": "YouTube",
+      "image": "https://i1.ytimg.com/vi/d7ow5zeNwx4/hqdefault.jpg",
+      "videoId": "d7ow5zeNwx4"
+    },
+    {
+      "id": "youtube-78cIQ3qOmEY",
+      "type": "video",
+      "title": "Claude has NO image generator — 7 tricks most people miss",
+      "url": "https://www.youtube.com/shorts/78cIQ3qOmEY",
+      "publishedAt": "2026-12-17T12:34:11.000Z",
+      "summary": "Claude has NO image generator — and its best model costs extra even on Pro. 7 tricks most people miss in today's Paragon AI MAG video 👇 https://youtu.be/v4hnUSEMy38 Follow Paragon AI MAG…",
+      "source": "YouTube",
+      "image": "https://i4.ytimg.com/vi/78cIQ3qOmEY/hqdefault.jpg",
+      "videoId": "78cIQ3qOmEY"
+    },
+    {
+      "id": "youtube-v4hnUSEMy38",
+      "type": "video",
+      "title": "How to Use Claude AI: 7 Tricks Most People Miss",
+      "url": "https://www.youtube.com/watch?v=v4hnUSEMy38",
+      "publishedAt": "2026-12-17T12:32:13.000Z",
+      "summary": "How to use Claude AI properly — not like a chat box. Claude's newest model, Fable 5.2, ranks number one for writing and building apps, but it is not in the free plan, and even Pro pays…",
+      "source": "YouTube",
+      "image": "https://i3.ytimg.com/vi/v4hnUSEMy38/hqdefault.jpg",
+      "videoId": "v4hnUSEMy38"
+    },
     {
       "id": "youtube-5mh4Df6JkdM",
       "type": "video",
@@ -91,39 +124,6 @@
       "image": "https://media.redcircle.com/images/2026/12/13/12/9df5e7c4-0e7f-4e4c-a0b3-1537e05cf674_podcast-cover.jpg",
       "audio": "https://audio4.redcircle.com/episodes/c26f3806-2f7a-4477-adcc-e1bf45908e93/stream.mp3",
       "duration": "2591"
-    },
-    {
-      "id": "youtube-eqyrilojws4",
-      "type": "video",
-      "title": "how to use chatgpt for work",
-      "url": "https://www.youtube.com/watch?v=eqyrilojws4",
-      "publishedAt": "2026-12-13T12:22:42.000Z",
-      "summary": "The full Paragon AI MAG episode covers the whole topic — the evidence, the traps, and the complete system: https://www.youtube.com/watch?v=oNxz5bZlfBU Subscribe to Paragon AI MAG for a new…",
-      "source": "YouTube",
-      "image": "https://i2.ytimg.com/vi/eqyrilojws4/hqdefault.jpg",
-      "videoId": "eqyrilojws4"
-    },
-    {
-      "id": "youtube-sxOSppNXyAY",
-      "type": "video",
-      "title": "How to Use ChatGPT for Work: 40% Faster #ChatGPT #AI",
-      "url": "https://www.youtube.com/shorts/sxOSppNXyAY",
-      "publishedAt": "2026-12-13T12:20:59.000Z",
-      "summary": "Consultants using AI finished suitable tasks 25% faster — but on one task outside AI's ability, they were 19 points more likely to be wrong. The 5-step system is in the long video 👉…",
-      "source": "YouTube",
-      "image": "https://i4.ytimg.com/vi/sxOSppNXyAY/hqdefault.jpg",
-      "videoId": "sxOSppNXyAY"
-    },
-    {
-      "id": "youtube-oNxz5bZlfBU",
-      "type": "video",
-      "title": "How to Use ChatGPT for Work: 40% Faster",
-      "url": "https://www.youtube.com/watch?v=oNxz5bZlfBU",
-      "publishedAt": "2026-12-13T12:19:16.000Z",
-      "summary": "How to use ChatGPT for work: professionals using ChatGPT finished writing tasks 40 percent faster, and blind-rated quality went up 18 percent (Science, 453 professionals). Used the wrong…",
-      "source": "YouTube",
-      "image": "https://i4.ytimg.com/vi/oNxz5bZlfBU/hqdefault.jpg",
-      "videoId": "oNxz5bZlfBU"
     },
     {
       "id": "redcircle-734161ba-6c3c-4054-ac8c-ed4e71951788",
