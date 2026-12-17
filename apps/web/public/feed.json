@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-17T12:59:31.931Z",
+  "updatedAt": "2026-12-17T22:02:36.087Z",
   "items": [
+    {
+      "id": "redcircle-4c33da04-b97a-48c2-b488-ea2feeca00c9",
+      "type": "podcast",
+      "title": "How to Use Claude AI: 7 Tricks Most People Miss",
+      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/62d40905-af59-454c-9de0-bb110f398af9",
+      "publishedAt": "2026-12-17T13:10:44.000Z",
+      "summary": "Paragon AI MAG — How to use Claude AI properly: Projects, Artifacts, the model ladder, a 500-page memory, connectors, Skills, Duet — and why the best model costs extra even on Pro. Verdict:…",
+      "source": "RedCircle",
+      "image": "https://media.redcircle.com/images/2026/12/17/13/4bce4085-4428-4d8f-bba6-d5fc7bd220be_podcast-cover.jpg",
+      "audio": "https://audio4.redcircle.com/episodes/62d40905-af59-454c-9de0-bb110f398af9/stream.mp3",
+      "duration": "1248"
+    },
     {
       "id": "youtube-d7ow5zeNwx4",
       "type": "video",
@@ -192,18 +204,6 @@
       "summary": "https://youtu.be/n3fpdi0o718 *By Paragon AI MAG — Series 7, Episode 5, “AI Explained in Plain Words”* **Verdict: CLEARED.** Prompt engineering produces measurable, substantial performance…",
       "source": "Substack",
       "image": "https://substackcdn.com/image/fetch/$s_!k3hb!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3fe2582c-2ebe-4e9a-b043-ad8ecaf3893d_400x400.png"
-    },
-    {
-      "id": "redcircle-26637cc7-b577-4381-ba0d-227bba32e6db",
-      "type": "podcast",
-      "title": "Why Does AI Hallucinate? The Confident Guess",
-      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/57a833e7-8f0c-40a0-b422-9f457784ae09",
-      "publishedAt": "2026-12-05T13:12:40.000Z",
-      "summary": "Why does AI hallucinate? ChatGPT gets factual questions wrong almost half the time without web search — and sounds completely sure about it. In today's episode we walk through the real…",
-      "source": "RedCircle",
-      "image": "https://media.redcircle.com/images/2026/12/5/13/7c107fe2-d2e9-4f92-a1f0-d0185a5a4003_podcast-cover.jpg",
-      "audio": "https://audio4.redcircle.com/episodes/57a833e7-8f0c-40a0-b422-9f457784ae09/stream.mp3",
-      "duration": "2795"
     },
     {
       "id": "substack-https://paragonaimag.substack.com/p/why-does-ai-hallucinate",
