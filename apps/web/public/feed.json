@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:02:36.087Z",
+  "updatedAt": "2026-12-18T05:18:37.624Z",
   "items": [
     {
       "id": "redcircle-4c33da04-b97a-48c2-b488-ea2feeca00c9",
@@ -12,6 +12,16 @@
       "image": "https://media.redcircle.com/images/2026/12/17/13/4bce4085-4428-4d8f-bba6-d5fc7bd220be_podcast-cover.jpg",
       "audio": "https://audio4.redcircle.com/episodes/62d40905-af59-454c-9de0-bb110f398af9/stream.mp3",
       "duration": "1248"
+    },
+    {
+      "id": "substack-https://paragonaimag.substack.com/p/how-to-use-claude-ai-7-tricks-most",
+      "type": "article",
+      "title": "How to Use Claude AI: 7 Tricks Most People Miss",
+      "url": "https://paragonaimag.substack.com/p/how-to-use-claude-ai-7-tricks-most",
+      "publishedAt": "2026-12-17T12:48:04.000Z",
+      "summary": "Claude’s newest model, Fable 5.2, ranks number one for writing and for building apps. It launched on November 9, 2026, alongside a restricted twin, Mythos 5.2, that most people cannot use.…",
+      "source": "Substack",
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/v4hnUSEMy38"
     },
     {
       "id": "youtube-d7ow5zeNwx4",
@@ -45,6 +55,16 @@
       "source": "YouTube",
       "image": "https://i3.ytimg.com/vi/v4hnUSEMy38/hqdefault.jpg",
       "videoId": "v4hnUSEMy38"
+    },
+    {
+      "id": "substack-https://paragonaimag.substack.com/p/how-to-use-gemini-ai-7-tricks-most",
+      "type": "article",
+      "title": "How to Use Gemini AI: 7 Tricks Most People Miss",
+      "url": "https://paragonaimag.substack.com/p/how-to-use-gemini-ai-7-tricks-most",
+      "publishedAt": "2026-12-16T12:27:25.000Z",
+      "summary": "Gemini rewards people who use the tools, not the chat box. Today’s Paragon AI MAG guide: the 7 tricks, the December 17 Gems deadline, and why free Gemini got shallower in October. Verdict:…",
+      "source": "Substack",
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/XPsqtE6CB_g"
     },
     {
       "id": "youtube-5mh4Df6JkdM",
@@ -104,6 +124,16 @@
       "duration": "2740"
     },
     {
+      "id": "substack-https://paragonaimag.substack.com/p/how-to-detect-ai-text-the-61-trap",
+      "type": "article",
+      "title": "How to Detect AI Text: The 61% Trap",
+      "url": "https://paragonaimag.substack.com/p/how-to-detect-ai-text-the-61-trap",
+      "publishedAt": "2026-12-14T12:30:02.000Z",
+      "summary": "Vanderbilt’s arithmetic should end the ‘99% accurate’ debate: a 1% AI-detector error rate across 75,000 papers is ~750 wrongly flagged students a year. Today’s Paragon AI MAG episode — How…",
+      "source": "Substack",
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/u74Uatr63hU"
+    },
+    {
       "id": "youtube-LnNOcaAksUs",
       "type": "video",
       "title": "Which Jobs Will AI Replace First? | Paragon AI MAG",
@@ -138,6 +168,16 @@
       "duration": "2591"
     },
     {
+      "id": "substack-https://paragonaimag.substack.com/p/how-to-use-chatgpt-for-work-40-faster",
+      "type": "article",
+      "title": "How to Use ChatGPT for Work: 40% Faster",
+      "url": "https://paragonaimag.substack.com/p/how-to-use-chatgpt-for-work-40-faster",
+      "publishedAt": "2026-12-13T12:26:12.000Z",
+      "summary": "Consultants using AI finished suitable tasks 25 percent faster — and were 19 points more likely to be wrong outside the frontier. In today’s Paragon AI MAG issue: the three experiments,…",
+      "source": "Substack",
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/oNxz5bZlfBU"
+    },
+    {
       "id": "redcircle-734161ba-6c3c-4054-ac8c-ed4e71951788",
       "type": "podcast",
       "title": "How to Learn AI: The 90-Day Plan",
@@ -150,6 +190,16 @@
       "duration": "2577"
     },
     {
+      "id": "substack-https://paragonaimag.substack.com/p/how-to-learn-ai-the-90-day-plan",
+      "type": "article",
+      "title": "How to Learn AI: The 90-Day Plan",
+      "url": "https://paragonaimag.substack.com/p/how-to-learn-ai-the-90-day-plan",
+      "publishedAt": "2026-12-12T12:26:39.000Z",
+      "summary": "Jobs that require AI skills offered 56 percent higher pay in job ads, double the premium of one year earlier. In today’s Paragon AI MAG issue: the two roads to learn AI, free courses with…",
+      "source": "Substack",
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/W36-J-8EM44"
+    },
+    {
       "id": "redcircle-3f7624ad-73c5-4ab4-92ba-d9a66ef7b92c",
       "type": "podcast",
       "title": "How to Write a Good Prompt for ChatGPT",
@@ -160,6 +210,16 @@
       "image": "https://media.redcircle.com/images/2026/12/11/12/9b351048-e3c2-45a8-a8c1-92457b1abb4c_podcast-cover.jpg",
       "audio": "https://audio4.redcircle.com/episodes/9b82af71-9de4-412e-9eb8-5a824bbf07c2/stream.mp3",
       "duration": "2411"
+    },
+    {
+      "id": "substack-https://paragonaimag.substack.com/p/how-to-write-a-good-prompt-for-chatgpt-7c8",
+      "type": "article",
+      "title": "How to Write a Good Prompt for ChatGPT",
+      "url": "https://paragonaimag.substack.com/p/how-to-write-a-good-prompt-for-chatgpt-7c8",
+      "publishedAt": "2026-12-11T12:32:09.000Z",
+      "summary": "Adding the words “let’s think step by step” once raised an AI’s maths score from 17.7 percent to 78.7 percent. In today’s Paragon AI MAG issue: the five-part prompt brief, the exact numbers…",
+      "source": "Substack",
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/xiNI_J5xwkg"
     },
     {
       "id": "redcircle-2dc190a4-696d-4fe7-bac8-149f89e3ca51",
@@ -204,66 +264,6 @@
       "summary": "https://youtu.be/n3fpdi0o718 *By Paragon AI MAG — Series 7, Episode 5, “AI Explained in Plain Words”* **Verdict: CLEARED.** Prompt engineering produces measurable, substantial performance…",
       "source": "Substack",
       "image": "https://substackcdn.com/image/fetch/$s_!k3hb!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3fe2582c-2ebe-4e9a-b043-ad8ecaf3893d_400x400.png"
-    },
-    {
-      "id": "substack-https://paragonaimag.substack.com/p/why-does-ai-hallucinate",
-      "type": "article",
-      "title": "Why Does AI Hallucinate?",
-      "url": "https://paragonaimag.substack.com/p/why-does-ai-hallucinate",
-      "publishedAt": "2026-12-05T12:31:26.000Z",
-      "summary": "In today’s Paragon AI MAG episode: why AI hallucinates. Prompt tricks cut errors by only 5–15%. Grounding — connecting the model to real documents and live search — cuts them by 75–90%.…",
-      "source": "Substack",
-      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/hou7ejHHscQ"
-    },
-    {
-      "id": "substack-https://paragonaimag.substack.com/p/how-to-tell-if-an-image-is-ai-generated",
-      "type": "article",
-      "title": "How to Tell If an Image Is AI-Generated",
-      "url": "https://paragonaimag.substack.com/p/how-to-tell-if-an-image-is-ai-generated",
-      "publishedAt": "2026-12-04T12:41:30.000Z",
-      "summary": "Series 7 “AI Explained in Plain Words”, Episode 3 You absolutely cannot tell anymore. In a real test, people told real photos from AI images correctly only 54% of the time — barely better…",
-      "source": "Substack",
-      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/tkldsxa7AiE"
-    },
-    {
-      "id": "substack-https://paragonaimag.substack.com/p/ai-vs-machine-learning-vs-deep-learning-fca",
-      "type": "article",
-      "title": "AI vs Machine Learning vs Deep Learning — Finally Clear",
-      "url": "https://paragonaimag.substack.com/p/ai-vs-machine-learning-vs-deep-learning-fca",
-      "publishedAt": "2026-12-03T12:23:55.000Z",
-      "summary": "https://www.youtube.com/watch?v=h2E19bcWHEs # AI vs Machine Learning vs Deep Learning — Finally Clear *By Paragon AI MAG — Series 7, “AI Explained in Plain Words”, Episode 2* AI is not one…",
-      "source": "Substack",
-      "image": "https://substackcdn.com/image/fetch/$s_!k3hb!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3fe2582c-2ebe-4e9a-b043-ad8ecaf3893d_400x400.png"
-    },
-    {
-      "id": "substack-https://paragonaimag.substack.com/p/what-is-an-ai-agent-the-real-difference",
-      "type": "article",
-      "title": "What Is an AI Agent? The Real Difference Between Chatting and Acting",
-      "url": "https://paragonaimag.substack.com/p/what-is-an-ai-agent-the-real-difference",
-      "publishedAt": "2026-12-02T12:24:46.000Z",
-      "summary": "Series 7, “AI Explained in Plain Words”, Episode 1. Watch the video on YouTube and listen to the full conversation on the Paragon AI MAG podcast . A chatbot answers your question. An agent…",
-      "source": "Substack",
-      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/QFEaKmw0TdI"
-    },
-    {
-      "id": "substack-https://paragonaimag.substack.com/p/how-to-negotiate-a-job-offer-with",
-      "type": "article",
-      "title": "How to Negotiate a Job Offer — With AI as Your Coach",
-      "url": "https://paragonaimag.substack.com/p/how-to-negotiate-a-job-offer-with",
-      "publishedAt": "2026-12-01T12:27:09.000Z",
-      "summary": "🎧 Listen to the full podcast episode: https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/9492ba07-8f79-4595-af58-f261f45ddda9",
-      "source": "Substack",
-      "image": "https://substackcdn.com/image/fetch/$s_!k3hb!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3fe2582c-2ebe-4e9a-b043-ad8ecaf3893d_400x400.png"
-    },
-    {
-      "id": "substack-https://paragonaimag.substack.com/p/how-to-create-a-linkedin-profile",
-      "type": "article",
-      "title": "How to Create a LinkedIn Profile with AI — Without Sounding Like a Robot",
-      "url": "https://paragonaimag.substack.com/p/how-to-create-a-linkedin-profile",
-      "publishedAt": "2026-11-30T13:24:06.000Z",
-      "summary": "A complete LinkedIn profile gets 40 times more opportunities than an incomplete one — LinkedIn’s own number. But LinkedIn’s own AI now reads your profile before any recruiter does. In…",
-      "source": "Substack",
-      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/5BYbUaBi1qo"
     }
   ]
 }
