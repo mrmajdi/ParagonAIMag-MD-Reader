@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-18T12:41:37.229Z",
+  "updatedAt": "2026-12-18T21:57:45.932Z",
   "items": [
+    {
+      "id": "redcircle-0efd7bf0-1fcc-463a-ad3f-e4560c07490d",
+      "type": "podcast",
+      "title": "How to Use Perplexity AI to Check Any Claim",
+      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/e2777ae4-71f5-4946-91b0-76ffdb9005bd",
+      "publishedAt": "2026-12-18T13:00:13.000Z",
+      "summary": "Paragon AI MAG — How to use Perplexity AI to check any claim: the 37% citation test, the five-step checking method, free vs Pro vs Max, Research mode, Projects, Comet and Computer credits.…",
+      "source": "RedCircle",
+      "image": "https://media.redcircle.com/images/2026/12/18/13/1043ff56-2716-4df4-a3fc-c6b667770cc2_podcast-cover.jpg",
+      "audio": "https://audio4.redcircle.com/episodes/e2777ae4-71f5-4946-91b0-76ffdb9005bd/stream.mp3",
+      "duration": "3093"
+    },
     {
       "id": "youtube-BcjGqBIPjUo",
       "type": "video",
@@ -242,18 +254,6 @@
       "summary": "Series 7, Episode 7, “AI Explained in Plain Words” Verdict: WATCHING. Build one for yourself — it takes 10 minutes and it works. Don’t build one to sell — the publish-and-earn path is…",
       "source": "Substack",
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/Ml77-DQtjfs"
-    },
-    {
-      "id": "redcircle-968835f1-d22d-4031-ba88-7f26c2cffb16",
-      "type": "podcast",
-      "title": "How to Write a Good Prompt for ChatGPT: 5-Part Formula",
-      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/21b32979-7cf9-4871-bc45-967ff81ef384",
-      "publishedAt": "2026-12-06T13:16:40.000Z",
-      "summary": "Paragon AI MAG — Plain words. Verified data. No hype. Follow Paragon AI MAG so you never miss an episode. One example in your prompt can lift accuracy by more than half — and the second…",
-      "source": "RedCircle",
-      "image": "https://media.redcircle.com/images/2026/12/6/13/97c584d5-3650-409b-8b31-0df319c9d7b2_podcast-cover.jpg",
-      "audio": "https://audio4.redcircle.com/episodes/21b32979-7cf9-4871-bc45-967ff81ef384/stream.mp3",
-      "duration": "3442"
     },
     {
       "id": "substack-https://paragonaimag.substack.com/p/how-to-write-a-good-prompt-for-chatgpt",
