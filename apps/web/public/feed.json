@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-18T05:18:37.624Z",
+  "updatedAt": "2026-12-18T12:41:37.229Z",
   "items": [
+    {
+      "id": "youtube-BcjGqBIPjUo",
+      "type": "video",
+      "title": "How to Use Perplexity AI to Check Any Claim",
+      "url": "https://www.youtube.com/watch?v=BcjGqBIPjUo",
+      "publishedAt": "2026-12-18T12:27:09.000Z",
+      "summary": "The short answer: Search for facts, Research for decisions, open two sources before you repeat any claim. The full Paragon AI MAG episode covers the whole topic:…",
+      "source": "YouTube",
+      "image": "https://i3.ytimg.com/vi/BcjGqBIPjUo/hqdefault.jpg",
+      "videoId": "BcjGqBIPjUo"
+    },
+    {
+      "id": "youtube-zApUSzcsi-A",
+      "type": "video",
+      "title": "37% Wrong — Still Best of Eight #Shorts",
+      "url": "https://www.youtube.com/shorts/zApUSzcsi-A",
+      "publishedAt": "2026-12-18T12:22:55.000Z",
+      "summary": "Perplexity was wrong 37% of the time — and that was the BEST score of eight AI search tools. The five-step claim check is in today's Paragon AI MAG video 👇 https://youtu.be/d1Jps764h5w…",
+      "source": "YouTube",
+      "image": "https://i3.ytimg.com/vi/zApUSzcsi-A/hqdefault.jpg",
+      "videoId": "zApUSzcsi-A"
+    },
     {
       "id": "redcircle-4c33da04-b97a-48c2-b488-ea2feeca00c9",
       "type": "podcast",
@@ -132,28 +154,6 @@
       "summary": "Vanderbilt’s arithmetic should end the ‘99% accurate’ debate: a 1% AI-detector error rate across 75,000 papers is ~750 wrongly flagged students a year. Today’s Paragon AI MAG episode — How…",
       "source": "Substack",
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/u74Uatr63hU"
-    },
-    {
-      "id": "youtube-LnNOcaAksUs",
-      "type": "video",
-      "title": "Which Jobs Will AI Replace First? | Paragon AI MAG",
-      "url": "https://www.youtube.com/shorts/LnNOcaAksUs",
-      "publishedAt": "2026-12-14T12:23:54.000Z",
-      "summary": "Programmers have the highest AI exposure of 756 jobs measured — 75% of their daily tasks. Which jobs go first? The full ranking is in the Paragon AI MAG video 👇 Follow Paragon AI MAG for…",
-      "source": "YouTube",
-      "image": "https://i1.ytimg.com/vi/LnNOcaAksUs/hqdefault.jpg",
-      "videoId": "LnNOcaAksUs"
-    },
-    {
-      "id": "youtube-6Q5U5jWZV9s",
-      "type": "video",
-      "title": "How to Detect AI Text: The 61% Trap",
-      "url": "https://www.youtube.com/shorts/6Q5U5jWZV9s",
-      "publishedAt": "2026-12-14T12:21:10.000Z",
-      "summary": "61% of these human essays were flagged as AI. A detector score is a question, not a verdict. Full 4-step check in today's Paragon AI MAG video 👇 https://youtu.be/u74Uatr63hU Follow Paragon…",
-      "source": "YouTube",
-      "image": "https://i3.ytimg.com/vi/6Q5U5jWZV9s/hqdefault.jpg",
-      "videoId": "6Q5U5jWZV9s"
     },
     {
       "id": "redcircle-cd54d9c5-9e8f-42c3-b461-7519acf00ab1",
