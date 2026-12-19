@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-19T12:00:42.777Z",
+  "updatedAt": "2026-12-19T17:01:29.082Z",
   "items": [
+    {
+      "id": "redcircle-b941942e-d30b-40bd-bb67-5f8029c4118a",
+      "type": "podcast",
+      "title": "How to Use Microsoft Copilot: Save 1h 42m a Week",
+      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/47c4baa0-2adb-4810-8f22-fc5cda165b9d",
+      "publishedAt": "2026-12-19T12:35:42.000Z",
+      "summary": "Paragon AI MAG - How to Use Microsoft Copilot: Save 1h 42m a Week. Follow Paragon AI MAG so you never miss an episode. How to use Microsoft Copilot: the 1h 42m-a-week UK test, the…",
+      "source": "RedCircle",
+      "image": "https://media.redcircle.com/images/2026/12/19/12/2fd2c759-8bd3-4676-84da-1bb49b826c98_podcast-cover.jpg",
+      "audio": "https://audio4.redcircle.com/episodes/47c4baa0-2adb-4810-8f22-fc5cda165b9d/stream.mp3",
+      "duration": "2263"
+    },
+    {
+      "id": "youtube-nGvc1G4uHJc",
+      "type": "video",
+      "title": "How to Use Microsoft Copilot: Save 1h 42m a Week",
+      "url": "https://www.youtube.com/shorts/nGvc1G4uHJc",
+      "publishedAt": "2026-12-19T12:23:50.000Z",
+      "summary": "Copilot saved UK staff 1h 42m a week — in a 10,000-licence test. The five-step method is in today's Paragon AI MAG video 👇 https://www.youtube.com/watch?v=khliAlApRXQ Follow Paragon AI MAG…",
+      "source": "YouTube",
+      "image": "https://i3.ytimg.com/vi/nGvc1G4uHJc/hqdefault.jpg",
+      "videoId": "nGvc1G4uHJc"
+    },
     {
       "id": "redcircle-0efd7bf0-1fcc-463a-ad3f-e4560c07490d",
       "type": "podcast",
@@ -123,17 +146,6 @@
       "videoId": "hCBgGiMRJsA"
     },
     {
-      "id": "youtube-XPsqtE6CB_g",
-      "type": "video",
-      "title": "How to Use Gemini AI: 7 Tricks Most People Miss",
-      "url": "https://www.youtube.com/watch?v=XPsqtE6CB_g",
-      "publishedAt": "2026-12-16T12:17:02.000Z",
-      "summary": "How to use Gemini AI properly — not like a search box. Gemini has over one billion monthly users, and tomorrow, December 17, Google deletes every Gem on personal accounts. Some of your…",
-      "source": "YouTube",
-      "image": "https://i1.ytimg.com/vi/XPsqtE6CB_g/hqdefault.jpg",
-      "videoId": "XPsqtE6CB_g"
-    },
-    {
       "id": "redcircle-d3bc7f7c-2e2a-45dc-8f62-f422f7e21f48",
       "type": "podcast",
       "title": "How to Use Gemini AI: 7 Tricks Most People Miss",
@@ -232,18 +244,6 @@
       "summary": "Adding the words “let’s think step by step” once raised an AI’s maths score from 17.7 percent to 78.7 percent. In today’s Paragon AI MAG issue: the five-part prompt brief, the exact numbers…",
       "source": "Substack",
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/xiNI_J5xwkg"
-    },
-    {
-      "id": "redcircle-2dc190a4-696d-4fe7-bac8-149f89e3ca51",
-      "type": "podcast",
-      "title": "How to Build Your Own ChatGPT — Before Dec 11",
-      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/ca9147cf-a273-41a5-97bf-14257c0e35a3",
-      "publishedAt": "2026-12-08T13:26:41.000Z",
-      "summary": "OpenAI is deleting custom GPTs on December 11 — and more than 3 million were built in two months. In this episode of Paragon AI MAG, we show the three real paths left: the 10-minute ChatGPT…",
-      "source": "RedCircle",
-      "image": "https://media.redcircle.com/images/2026/12/8/13/2c59faf5-57b4-4ed7-a7a5-59c58ff68f11_podcast-cover.jpg",
-      "audio": "https://audio4.redcircle.com/episodes/ca9147cf-a273-41a5-97bf-14257c0e35a3/stream.mp3",
-      "duration": "2513"
     },
     {
       "id": "substack-https://paragonaimag.substack.com/p/how-to-build-your-own-chatgpt-before",
