@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-21T05:36:28.117Z",
+  "updatedAt": "2026-12-21T15:12:35.018Z",
   "items": [
+    {
+      "id": "redcircle-40c6a888-b304-41de-9c59-9ca8ad4d3d11",
+      "type": "podcast",
+      "title": "Skydive Explained: ChatGPT Drives Your PC",
+      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/5a77f7da-3f2e-44cb-9d63-d5ff6f2e54f6",
+      "publishedAt": "2026-12-21T10:10:41.000Z",
+      "summary": "Paragon AI MAG — Skydive explained: ChatGPT watches your screen live and drives your Mac or Windows PC. Follow Paragon AI MAG so you never miss an episode. The 17x and 26x speed claims,…",
+      "source": "RedCircle",
+      "image": "https://media.redcircle.com/images/2026/12/21/10/b5179cc6-7cdc-4504-8dc9-8b9a60926129_podcast-cover.jpg",
+      "audio": "https://audio4.redcircle.com/episodes/5a77f7da-3f2e-44cb-9d63-d5ff6f2e54f6/stream.mp3",
+      "duration": "3135"
+    },
+    {
+      "id": "youtube-LBhY1RA5Cwk",
+      "type": "video",
+      "title": "ChatGPT now drives your PC while you talk #OpenAISkydive #ParagonAIMAG",
+      "url": "https://www.youtube.com/shorts/LBhY1RA5Cwk",
+      "publishedAt": "2026-12-21T09:58:08.000Z",
+      "summary": "ChatGPT now drives your PC while you talk. OpenAI claims 17x faster — nobody independent has verified it yet. Full Paragon AI MAG guide: https://youtu.be/vf0vcbBXLPs Follow Paragon AI MAG…",
+      "source": "YouTube",
+      "image": "https://i1.ytimg.com/vi/LBhY1RA5Cwk/hqdefault.jpg",
+      "videoId": "LBhY1RA5Cwk"
+    },
+    {
+      "id": "youtube-vf0vcbBXLPs",
+      "type": "video",
+      "title": "Skydive Explained: ChatGPT Drives Your PC",
+      "url": "https://www.youtube.com/watch?v=vf0vcbBXLPs",
+      "publishedAt": "2026-12-21T09:56:35.000Z",
+      "summary": "Skydive explained: ChatGPT now watches your whole screen live and drives your Mac or Windows PC while you talk. Launched December 14 on Mac, December 18 on Windows. Paragon AI MAG tested…",
+      "source": "YouTube",
+      "image": "https://i3.ytimg.com/vi/vf0vcbBXLPs/hqdefault.jpg",
+      "videoId": "vf0vcbBXLPs"
+    },
     {
       "id": "redcircle-b941942e-d30b-40bd-bb67-5f8029c4118a",
       "type": "podcast",
@@ -124,28 +158,6 @@
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/XPsqtE6CB_g"
     },
     {
-      "id": "youtube-5mh4Df6JkdM",
-      "type": "video",
-      "title": "how to use gemini ai",
-      "url": "https://www.youtube.com/watch?v=5mh4Df6JkdM",
-      "publishedAt": "2026-12-16T12:21:20.000Z",
-      "summary": "The short answer, in 90 seconds. Full 7 tricks: https://youtu.be/XPsqtE6CB_g Follow Paragon AI MAG for daily AI guides.",
-      "source": "YouTube",
-      "image": "https://i2.ytimg.com/vi/5mh4Df6JkdM/hqdefault.jpg",
-      "videoId": "5mh4Df6JkdM"
-    },
-    {
-      "id": "youtube-hCBgGiMRJsA",
-      "type": "video",
-      "title": "Google deletes your Gemini Gems tomorrow — save your files tonight",
-      "url": "https://www.youtube.com/shorts/hCBgGiMRJsA",
-      "publishedAt": "2026-12-16T12:18:29.000Z",
-      "summary": "Google deletes your Gemini Gems tomorrow, Dec 17 — and GitHub, audio, video and zip files do NOT transfer. Save them tonight. All 7 tricks in today's Paragon AI MAG video 👇…",
-      "source": "YouTube",
-      "image": "https://i1.ytimg.com/vi/hCBgGiMRJsA/hqdefault.jpg",
-      "videoId": "hCBgGiMRJsA"
-    },
-    {
       "id": "redcircle-d3bc7f7c-2e2a-45dc-8f62-f422f7e21f48",
       "type": "podcast",
       "title": "How to Use Gemini AI: 7 Tricks Most People Miss",
@@ -222,18 +234,6 @@
       "summary": "Jobs that require AI skills offered 56 percent higher pay in job ads, double the premium of one year earlier. In today’s Paragon AI MAG issue: the two roads to learn AI, free courses with…",
       "source": "Substack",
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/W36-J-8EM44"
-    },
-    {
-      "id": "redcircle-3f7624ad-73c5-4ab4-92ba-d9a66ef7b92c",
-      "type": "podcast",
-      "title": "How to Write a Good Prompt for ChatGPT",
-      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/9b82af71-9de4-412e-9eb8-5a824bbf07c2",
-      "publishedAt": "2026-12-11T12:50:02.000Z",
-      "summary": "Paragon AI MAG — AI Explained in Plain Words.Follow Paragon AI MAG so you never miss an episode.Adding the words \"let's think step by step\" once raised an AI's maths score from 17.7 percent…",
-      "source": "RedCircle",
-      "image": "https://media.redcircle.com/images/2026/12/11/12/9b351048-e3c2-45a8-a8c1-92457b1abb4c_podcast-cover.jpg",
-      "audio": "https://audio4.redcircle.com/episodes/9b82af71-9de4-412e-9eb8-5a824bbf07c2/stream.mp3",
-      "duration": "2411"
     },
     {
       "id": "substack-https://paragonaimag.substack.com/p/how-to-write-a-good-prompt-for-chatgpt-7c8",
