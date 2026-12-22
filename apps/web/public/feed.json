@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-21T15:12:35.018Z",
+  "updatedAt": "2026-12-22T00:33:39.145Z",
   "items": [
+    {
+      "id": "youtube-EyYeN-z3f2I",
+      "type": "video",
+      "title": "DeepSeek is free, but since November it has a hidden daily limit it never published.",
+      "url": "https://www.youtube.com/shorts/EyYeN-z3f2I",
+      "publishedAt": "2026-12-21T16:36:59.000Z",
+      "summary": "DeepSeek is free, but since November it has a hidden daily limit it never published. Full Paragon AI MAG guide on the channel. Follow Paragon AI MAG for a tested AI guide every day.…",
+      "source": "YouTube",
+      "image": "https://i2.ytimg.com/vi/EyYeN-z3f2I/hqdefault.jpg",
+      "videoId": "EyYeN-z3f2I"
+    },
+    {
+      "id": "youtube-toMXQ1cGDJU",
+      "type": "video",
+      "title": "DeepSeek Is Free: What It Beats Paid AI At",
+      "url": "https://www.youtube.com/watch?v=toMXQ1cGDJU",
+      "publishedAt": "2026-12-21T16:34:54.000Z",
+      "summary": "DeepSeek is free — but free changed in November. The new V4.1-Flash-1214 model landed December 14, 2026 on web, app and API, with no paid consumer plan while rivals charge about $20 a…",
+      "source": "YouTube",
+      "image": "https://i1.ytimg.com/vi/toMXQ1cGDJU/hqdefault.jpg",
+      "videoId": "toMXQ1cGDJU"
+    },
     {
       "id": "redcircle-40c6a888-b304-41de-9c59-9ca8ad4d3d11",
       "type": "podcast",
@@ -126,28 +148,6 @@
       "videoId": "d7ow5zeNwx4"
     },
     {
-      "id": "youtube-78cIQ3qOmEY",
-      "type": "video",
-      "title": "Claude has NO image generator — 7 tricks most people miss",
-      "url": "https://www.youtube.com/shorts/78cIQ3qOmEY",
-      "publishedAt": "2026-12-17T12:34:11.000Z",
-      "summary": "Claude has NO image generator — and its best model costs extra even on Pro. 7 tricks most people miss in today's Paragon AI MAG video 👇 https://youtu.be/v4hnUSEMy38 Follow Paragon AI MAG…",
-      "source": "YouTube",
-      "image": "https://i4.ytimg.com/vi/78cIQ3qOmEY/hqdefault.jpg",
-      "videoId": "78cIQ3qOmEY"
-    },
-    {
-      "id": "youtube-v4hnUSEMy38",
-      "type": "video",
-      "title": "How to Use Claude AI: 7 Tricks Most People Miss",
-      "url": "https://www.youtube.com/watch?v=v4hnUSEMy38",
-      "publishedAt": "2026-12-17T12:32:13.000Z",
-      "summary": "How to use Claude AI properly — not like a chat box. Claude's newest model, Fable 5.2, ranks number one for writing and building apps, but it is not in the free plan, and even Pro pays…",
-      "source": "YouTube",
-      "image": "https://i3.ytimg.com/vi/v4hnUSEMy38/hqdefault.jpg",
-      "videoId": "v4hnUSEMy38"
-    },
-    {
       "id": "substack-https://paragonaimag.substack.com/p/how-to-use-gemini-ai-7-tricks-most",
       "type": "article",
       "title": "How to Use Gemini AI: 7 Tricks Most People Miss",
@@ -212,18 +212,6 @@
       "summary": "Consultants using AI finished suitable tasks 25 percent faster — and were 19 points more likely to be wrong outside the frontier. In today’s Paragon AI MAG issue: the three experiments,…",
       "source": "Substack",
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/oNxz5bZlfBU"
-    },
-    {
-      "id": "redcircle-734161ba-6c3c-4054-ac8c-ed4e71951788",
-      "type": "podcast",
-      "title": "How to Learn AI: The 90-Day Plan",
-      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/0d341ca6-8c37-4ae9-b8ab-3a2dde0d0949",
-      "publishedAt": "2026-12-12T12:40:47.000Z",
-      "summary": "Paragon AI MAG — Jobs that require AI skills offered 56 percent higher pay in job ads, double the premium of one year earlier. Paragon AI MAG goes deep on the two roads to learn AI, the…",
-      "source": "RedCircle",
-      "image": "https://media.redcircle.com/images/2026/12/12/12/e18e1502-d7ff-4870-8679-c02d4a04f31d_podcast-cover.jpg",
-      "audio": "https://audio4.redcircle.com/episodes/0d341ca6-8c37-4ae9-b8ab-3a2dde0d0949/stream.mp3",
-      "duration": "2577"
     },
     {
       "id": "substack-https://paragonaimag.substack.com/p/how-to-learn-ai-the-90-day-plan",
