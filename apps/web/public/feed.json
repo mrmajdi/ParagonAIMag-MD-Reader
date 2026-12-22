@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-22T00:33:39.145Z",
+  "updatedAt": "2026-12-22T13:58:10.542Z",
   "items": [
+    {
+      "id": "redcircle-ebc8db7c-0d98-4f95-8b91-c65f02b969e7",
+      "type": "podcast",
+      "title": "ChatGPT Makes Videos Now: By Writing Code",
+      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/f1a53656-0444-4722-be4d-38adf2abfab6",
+      "publishedAt": "2026-12-22T12:50:53.000Z",
+      "summary": "Paragon AI MAG Follow Paragon AI MAG so you never miss an episode.ChatGPT Makes Videos Now: By Writing Code. No video model inside ChatGPT — since 11 December 2026 GPT-6.3 Astra writes…",
+      "source": "RedCircle",
+      "image": "https://media.redcircle.com/images/2026/12/22/12/2f1538c9-3d5a-4b08-82a0-be2b61bc3c7a_podcast-cover.jpg",
+      "audio": "https://audio4.redcircle.com/episodes/f1a53656-0444-4722-be4d-38adf2abfab6/stream.mp3",
+      "duration": "2577"
+    },
+    {
+      "id": "youtube-fGNlzxmOU1s",
+      "type": "video",
+      "title": "ChatGPT Makes Videos Now: By Writing Code",
+      "url": "https://www.youtube.com/shorts/fGNlzxmOU1s",
+      "publishedAt": "2026-12-22T12:21:06.000Z",
+      "summary": "ChatGPT makes videos again, but there is no video model inside it. Since 11 Dec 2026 it writes code that builds the scene and renders the MP4. Full breakdown on Paragon AI MAG:…",
+      "source": "YouTube",
+      "image": "https://i3.ytimg.com/vi/fGNlzxmOU1s/hqdefault.jpg",
+      "videoId": "fGNlzxmOU1s"
+    },
     {
       "id": "youtube-EyYeN-z3f2I",
       "type": "video",
@@ -137,17 +160,6 @@
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/v4hnUSEMy38"
     },
     {
-      "id": "youtube-d7ow5zeNwx4",
-      "type": "video",
-      "title": "A complete LinkedIn profile gets 40x more opportunities",
-      "url": "https://www.youtube.com/shorts/d7ow5zeNwx4",
-      "publishedAt": "2026-12-17T12:37:07.000Z",
-      "summary": "A complete LinkedIn profile gets 40x more opportunities — and your first reader is LinkedIn's own AI. The full 30-minute method is in the Paragon AI MAG video 👇…",
-      "source": "YouTube",
-      "image": "https://i1.ytimg.com/vi/d7ow5zeNwx4/hqdefault.jpg",
-      "videoId": "d7ow5zeNwx4"
-    },
-    {
       "id": "substack-https://paragonaimag.substack.com/p/how-to-use-gemini-ai-7-tricks-most",
       "type": "article",
       "title": "How to Use Gemini AI: 7 Tricks Most People Miss",
@@ -190,18 +202,6 @@
       "summary": "Vanderbilt’s arithmetic should end the ‘99% accurate’ debate: a 1% AI-detector error rate across 75,000 papers is ~750 wrongly flagged students a year. Today’s Paragon AI MAG episode — How…",
       "source": "Substack",
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/u74Uatr63hU"
-    },
-    {
-      "id": "redcircle-cd54d9c5-9e8f-42c3-b461-7519acf00ab1",
-      "type": "podcast",
-      "title": "How to Use ChatGPT for Work: 40% Faster",
-      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/c26f3806-2f7a-4477-adcc-e1bf45908e93",
-      "publishedAt": "2026-12-13T12:35:43.000Z",
-      "summary": "Paragon AI MAG — How to Use ChatGPT for Work: 40% Faster. Follow Paragon AI MAG so you never miss an episode. Professionals using ChatGPT finished writing tasks 40 percent faster with…",
-      "source": "RedCircle",
-      "image": "https://media.redcircle.com/images/2026/12/13/12/9df5e7c4-0e7f-4e4c-a0b3-1537e05cf674_podcast-cover.jpg",
-      "audio": "https://audio4.redcircle.com/episodes/c26f3806-2f7a-4477-adcc-e1bf45908e93/stream.mp3",
-      "duration": "2591"
     },
     {
       "id": "substack-https://paragonaimag.substack.com/p/how-to-use-chatgpt-for-work-40-faster",
