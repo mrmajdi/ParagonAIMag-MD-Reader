@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-23T05:58:50.164Z",
+  "updatedAt": "2026-12-23T13:45:16.032Z",
   "items": [
+    {
+      "id": "youtube-ghcWl5le90k",
+      "type": "video",
+      "title": "Which $20 AI wins — ChatGPT, Claude or Gemini?",
+      "url": "https://www.youtube.com/shorts/ghcWl5le90k",
+      "publishedAt": "2026-12-23T12:48:52.000Z",
+      "summary": "Which $20 AI wins — ChatGPT, Claude or Gemini? Same price, different value. Full guide on Paragon AI MAG: https://youtu.be/uJBXGyOvteE Follow Paragon AI MAG for a new test every day.",
+      "source": "YouTube",
+      "image": "https://i4.ytimg.com/vi/ghcWl5le90k/hqdefault.jpg",
+      "videoId": "ghcWl5le90k"
+    },
+    {
+      "id": "youtube-uJBXGyOvteE",
+      "type": "video",
+      "title": "Best AI Subscription: ChatGPT, Claude or Gemini?",
+      "url": "https://www.youtube.com/watch?v=uJBXGyOvteE",
+      "publishedAt": "2026-12-23T12:47:37.000Z",
+      "summary": "Best AI subscription in December 2026: ChatGPT Plus, Claude Pro and Google AI Pro all cost about $20 — so which $20 actually wins? We compare exact prices, the hidden 5-hour and weekly…",
+      "source": "YouTube",
+      "image": "https://i2.ytimg.com/vi/uJBXGyOvteE/hqdefault.jpg",
+      "videoId": "uJBXGyOvteE"
+    },
+    {
+      "id": "redcircle-332acf66-3228-4ee3-95f7-db4a08084aec",
+      "type": "podcast",
+      "title": "Best AI Subscription: ChatGPT, Claude or Gemini?",
+      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/83eb67d8-e9f6-49f3-915f-9a52d71ecc98",
+      "publishedAt": "2026-12-23T12:30:45.000Z",
+      "summary": "Paragon AI MAG Follow Paragon AI MAG so you never miss an episode. Best AI Subscription: ChatGPT, Claude or Gemini? All three charge about twenty dollars, so price decides nothing — your…",
+      "source": "RedCircle",
+      "image": "https://media.redcircle.com/images/2026/12/23/12/12d76c66-4072-4387-b00f-65050ba40f58_podcast-cover.jpg",
+      "audio": "https://audio4.redcircle.com/episodes/83eb67d8-e9f6-49f3-915f-9a52d71ecc98/stream.mp3",
+      "duration": "2627"
+    },
     {
       "id": "redcircle-ebc8db7c-0d98-4f95-8b91-c65f02b969e7",
       "type": "podcast",
@@ -116,28 +150,6 @@
       "duration": "3093"
     },
     {
-      "id": "youtube-BcjGqBIPjUo",
-      "type": "video",
-      "title": "How to Use Perplexity AI to Check Any Claim",
-      "url": "https://www.youtube.com/watch?v=BcjGqBIPjUo",
-      "publishedAt": "2026-12-18T12:27:09.000Z",
-      "summary": "The short answer: Search for facts, Research for decisions, open two sources before you repeat any claim. The full Paragon AI MAG episode covers the whole topic:…",
-      "source": "YouTube",
-      "image": "https://i3.ytimg.com/vi/BcjGqBIPjUo/hqdefault.jpg",
-      "videoId": "BcjGqBIPjUo"
-    },
-    {
-      "id": "youtube-zApUSzcsi-A",
-      "type": "video",
-      "title": "37% Wrong — Still Best of Eight #Shorts",
-      "url": "https://www.youtube.com/shorts/zApUSzcsi-A",
-      "publishedAt": "2026-12-18T12:22:55.000Z",
-      "summary": "Perplexity was wrong 37% of the time — and that was the BEST score of eight AI search tools. The five-step claim check is in today's Paragon AI MAG video 👇 https://youtu.be/d1Jps764h5w…",
-      "source": "YouTube",
-      "image": "https://i3.ytimg.com/vi/zApUSzcsi-A/hqdefault.jpg",
-      "videoId": "zApUSzcsi-A"
-    },
-    {
       "id": "redcircle-4c33da04-b97a-48c2-b488-ea2feeca00c9",
       "type": "podcast",
       "title": "How to Use Claude AI: 7 Tricks Most People Miss",
@@ -180,18 +192,6 @@
       "image": "https://media.redcircle.com/images/2026/12/16/12/9507a007-d4d5-4e86-afd0-c626cde2901f_podcast-cover.jpg",
       "audio": "https://audio4.redcircle.com/episodes/8ba58e65-be4a-43c7-b1d7-3f1406242230/stream.mp3",
       "duration": "2962"
-    },
-    {
-      "id": "redcircle-f49f8225-9191-4949-9714-f0c3ce0588d1",
-      "type": "podcast",
-      "title": "How to Detect AI Text: The 61% Trap",
-      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/3bc61aad-1dc1-4a98-b146-0f70994ce4c2",
-      "publishedAt": "2026-12-14T12:50:36.000Z",
-      "summary": "Paragon AI MAG — How to Detect AI Text: The 61% Trap. Follow Paragon AI MAG so you never miss an episode. How to detect AI text without accusing the wrong person — the 61% trap,…",
-      "source": "RedCircle",
-      "image": "https://media.redcircle.com/images/2026/12/14/12/aa56cc08-f0d7-4f6a-ad27-d6b3a3afaf91_podcast-cover.jpg",
-      "audio": "https://audio4.redcircle.com/episodes/3bc61aad-1dc1-4a98-b146-0f70994ce4c2/stream.mp3",
-      "duration": "2740"
     },
     {
       "id": "substack-https://paragonaimag.substack.com/p/how-to-detect-ai-text-the-61-trap",
