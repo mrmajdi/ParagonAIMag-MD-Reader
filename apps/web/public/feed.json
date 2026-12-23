@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:45:16.032Z",
+  "updatedAt": "2026-12-23T22:55:29.825Z",
   "items": [
     {
       "id": "youtube-ghcWl5le90k",
@@ -36,6 +36,16 @@
       "duration": "2627"
     },
     {
+      "id": "substack-https://paragonaimag.substack.com/p/best-ai-subscription-chatgpt-claude",
+      "type": "article",
+      "title": "Best AI Subscription: ChatGPT, Claude or Gemini?",
+      "url": "https://paragonaimag.substack.com/p/best-ai-subscription-chatgpt-claude",
+      "publishedAt": "2026-12-23T12:15:47.000Z",
+      "summary": "Series 8, Episode 12. Prices are US list prices before tax, checked 23 December 2026. All three charge about twenty dollars, so price decides nothing. Your job decides. ChatGPT Plus is $20…",
+      "source": "Substack",
+      "image": "https://substackcdn.com/image/fetch/$s_!k3hb!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3fe2582c-2ebe-4e9a-b043-ad8ecaf3893d_400x400.png"
+    },
+    {
       "id": "redcircle-ebc8db7c-0d98-4f95-8b91-c65f02b969e7",
       "type": "podcast",
       "title": "ChatGPT Makes Videos Now: By Writing Code",
@@ -46,6 +56,16 @@
       "image": "https://media.redcircle.com/images/2026/12/22/12/2f1538c9-3d5a-4b08-82a0-be2b61bc3c7a_podcast-cover.jpg",
       "audio": "https://audio4.redcircle.com/episodes/f1a53656-0444-4722-be4d-38adf2abfab6/stream.mp3",
       "duration": "2577"
+    },
+    {
+      "id": "substack-https://paragonaimag.substack.com/p/chatgpt-makes-videos-now-by-writing",
+      "type": "article",
+      "title": "ChatGPT Makes Videos Now: By Writing Code",
+      "url": "https://paragonaimag.substack.com/p/chatgpt-makes-videos-now-by-writing",
+      "publishedAt": "2026-12-22T12:36:47.000Z",
+      "summary": "22 December 2026. Verdict: 🟡 WATCHING. ChatGPT makes videos again — but not with a video model. Since 11 December 2026 it writes code that builds the scene and renders the MP4. ## The…",
+      "source": "Substack",
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/K1vQwIW701U"
     },
     {
       "id": "youtube-fGNlzxmOU1s",
@@ -93,6 +113,16 @@
       "duration": "3135"
     },
     {
+      "id": "substack-https://paragonaimag.substack.com/p/skydive-explained-chatgpt-drives",
+      "type": "article",
+      "title": "Skydive Explained: ChatGPT Drives Your PC",
+      "url": "https://paragonaimag.substack.com/p/skydive-explained-chatgpt-drives",
+      "publishedAt": "2026-12-21T10:05:05.000Z",
+      "summary": "ChatGPT can now drive your computer while you talk — and a recorded voice command opened a webpage through it in 2.6 seconds. Today’s Paragon AI MAG guide: how Skydive works, safe setup,…",
+      "source": "Substack",
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/vf0vcbBXLPs"
+    },
+    {
       "id": "youtube-LBhY1RA5Cwk",
       "type": "video",
       "title": "ChatGPT now drives your PC while you talk #OpenAISkydive #ParagonAIMAG",
@@ -127,6 +157,16 @@
       "duration": "2263"
     },
     {
+      "id": "substack-https://paragonaimag.substack.com/p/how-to-use-microsoft-copilot-save",
+      "type": "article",
+      "title": "How to Use Microsoft Copilot: Save 1h 42m a Week",
+      "url": "https://paragonaimag.substack.com/p/how-to-use-microsoft-copilot-save",
+      "publishedAt": "2026-12-19T12:28:01.000Z",
+      "summary": "Microsoft Copilot has the strongest measured office time saving of any AI assistant — 1h 42m a week in the UK Home Office test — and half its users still worry about accuracy. Today’s…",
+      "source": "Substack",
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/khliAlApRXQ"
+    },
+    {
       "id": "youtube-nGvc1G4uHJc",
       "type": "video",
       "title": "How to Use Microsoft Copilot: Save 1h 42m a Week",
@@ -148,6 +188,16 @@
       "image": "https://media.redcircle.com/images/2026/12/18/13/1043ff56-2716-4df4-a3fc-c6b667770cc2_podcast-cover.jpg",
       "audio": "https://audio4.redcircle.com/episodes/e2777ae4-71f5-4946-91b0-76ffdb9005bd/stream.mp3",
       "duration": "3093"
+    },
+    {
+      "id": "substack-https://paragonaimag.substack.com/p/how-to-use-perplexity-ai-to-check",
+      "type": "article",
+      "title": "How to Use Perplexity AI to Check Any Claim",
+      "url": "https://paragonaimag.substack.com/p/how-to-use-perplexity-ai-to-check",
+      "publishedAt": "2026-12-18T12:35:10.000Z",
+      "summary": "Series 8, Episode 7 (2026-12-18). Verdict: 🟡 WATCHING. Watch the video: Perplexity is the AI search engine that shows its sources under every answer. In the biggest independent test, it…",
+      "source": "Substack",
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/d1Jps764h5w"
     },
     {
       "id": "redcircle-4c33da04-b97a-48c2-b488-ea2feeca00c9",
@@ -202,56 +252,6 @@
       "summary": "Vanderbilt’s arithmetic should end the ‘99% accurate’ debate: a 1% AI-detector error rate across 75,000 papers is ~750 wrongly flagged students a year. Today’s Paragon AI MAG episode — How…",
       "source": "Substack",
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/u74Uatr63hU"
-    },
-    {
-      "id": "substack-https://paragonaimag.substack.com/p/how-to-use-chatgpt-for-work-40-faster",
-      "type": "article",
-      "title": "How to Use ChatGPT for Work: 40% Faster",
-      "url": "https://paragonaimag.substack.com/p/how-to-use-chatgpt-for-work-40-faster",
-      "publishedAt": "2026-12-13T12:26:12.000Z",
-      "summary": "Consultants using AI finished suitable tasks 25 percent faster — and were 19 points more likely to be wrong outside the frontier. In today’s Paragon AI MAG issue: the three experiments,…",
-      "source": "Substack",
-      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/oNxz5bZlfBU"
-    },
-    {
-      "id": "substack-https://paragonaimag.substack.com/p/how-to-learn-ai-the-90-day-plan",
-      "type": "article",
-      "title": "How to Learn AI: The 90-Day Plan",
-      "url": "https://paragonaimag.substack.com/p/how-to-learn-ai-the-90-day-plan",
-      "publishedAt": "2026-12-12T12:26:39.000Z",
-      "summary": "Jobs that require AI skills offered 56 percent higher pay in job ads, double the premium of one year earlier. In today’s Paragon AI MAG issue: the two roads to learn AI, free courses with…",
-      "source": "Substack",
-      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/W36-J-8EM44"
-    },
-    {
-      "id": "substack-https://paragonaimag.substack.com/p/how-to-write-a-good-prompt-for-chatgpt-7c8",
-      "type": "article",
-      "title": "How to Write a Good Prompt for ChatGPT",
-      "url": "https://paragonaimag.substack.com/p/how-to-write-a-good-prompt-for-chatgpt-7c8",
-      "publishedAt": "2026-12-11T12:32:09.000Z",
-      "summary": "Adding the words “let’s think step by step” once raised an AI’s maths score from 17.7 percent to 78.7 percent. In today’s Paragon AI MAG issue: the five-part prompt brief, the exact numbers…",
-      "source": "Substack",
-      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/xiNI_J5xwkg"
-    },
-    {
-      "id": "substack-https://paragonaimag.substack.com/p/how-to-build-your-own-chatgpt-before",
-      "type": "article",
-      "title": "How to Build Your Own ChatGPT — Before Dec 11",
-      "url": "https://paragonaimag.substack.com/p/how-to-build-your-own-chatgpt-before",
-      "publishedAt": "2026-12-08T13:00:22.000Z",
-      "summary": "Series 7, Episode 7, “AI Explained in Plain Words” Verdict: WATCHING. Build one for yourself — it takes 10 minutes and it works. Don’t build one to sell — the publish-and-earn path is…",
-      "source": "Substack",
-      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/Ml77-DQtjfs"
-    },
-    {
-      "id": "substack-https://paragonaimag.substack.com/p/how-to-write-a-good-prompt-for-chatgpt",
-      "type": "article",
-      "title": "How to Write a Good Prompt for ChatGPT: 5-Part Formula",
-      "url": "https://paragonaimag.substack.com/p/how-to-write-a-good-prompt-for-chatgpt",
-      "publishedAt": "2026-12-06T12:33:38.000Z",
-      "summary": "https://youtu.be/n3fpdi0o718 *By Paragon AI MAG — Series 7, Episode 5, “AI Explained in Plain Words”* **Verdict: CLEARED.** Prompt engineering produces measurable, substantial performance…",
-      "source": "Substack",
-      "image": "https://substackcdn.com/image/fetch/$s_!k3hb!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3fe2582c-2ebe-4e9a-b043-ad8ecaf3893d_400x400.png"
     }
   ]
 }
