@@ -1,6 +1,29 @@
 {
-  "updatedAt": "2026-12-24T06:00:32.427Z",
+  "updatedAt": "2026-12-24T13:50:08.553Z",
   "items": [
+    {
+      "id": "redcircle-c4d8814d-b9c3-4fa7-b62b-aa2969778146",
+      "type": "podcast",
+      "title": "How to Use Grok AI: Free, Fast, Real-Time",
+      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/d6f2d414-7946-478b-b593-890fd1c93bf4",
+      "publishedAt": "2026-12-24T12:40:46.000Z",
+      "summary": "Paragon AI MAG — a new AI guide every day. Follow Paragon AI MAG so you never miss an episode. Grok reads X live, so it is the fastest AI — and in one 766-query study it was wrong or partly…",
+      "source": "RedCircle",
+      "image": "https://media.redcircle.com/images/2026/12/24/12/0459b2cc-bb00-4a8a-84e7-3a808d1e7f01_podcast-cover.jpg",
+      "audio": "https://audio4.redcircle.com/episodes/d6f2d414-7946-478b-b593-890fd1c93bf4/stream.mp3",
+      "duration": "3922"
+    },
+    {
+      "id": "youtube-LG12X0ReP4k",
+      "type": "video",
+      "title": "How to Use Grok AI: Free, Fast, Real-Time",
+      "url": "https://www.youtube.com/shorts/LG12X0ReP4k",
+      "publishedAt": "2026-12-24T12:18:14.000Z",
+      "summary": "Grok is FREE and reads X live — but verify before you share. Full guide: https://youtu.be/3ysI4wz3Vy4 Follow Paragon AI MAG for a new AI guide every day.",
+      "source": "YouTube",
+      "image": "https://i1.ytimg.com/vi/LG12X0ReP4k/hqdefault.jpg",
+      "videoId": "LG12X0ReP4k"
+    },
     {
       "id": "youtube-ghcWl5le90k",
       "type": "video",
@@ -167,17 +190,6 @@
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/khliAlApRXQ"
     },
     {
-      "id": "youtube-nGvc1G4uHJc",
-      "type": "video",
-      "title": "How to Use Microsoft Copilot: Save 1h 42m a Week",
-      "url": "https://www.youtube.com/shorts/nGvc1G4uHJc",
-      "publishedAt": "2026-12-19T12:23:50.000Z",
-      "summary": "Copilot saved UK staff 1h 42m a week — in a 10,000-licence test. The five-step method is in today's Paragon AI MAG video 👇 https://www.youtube.com/watch?v=khliAlApRXQ Follow Paragon AI MAG…",
-      "source": "YouTube",
-      "image": "https://i3.ytimg.com/vi/nGvc1G4uHJc/hqdefault.jpg",
-      "videoId": "nGvc1G4uHJc"
-    },
-    {
       "id": "redcircle-0efd7bf0-1fcc-463a-ad3f-e4560c07490d",
       "type": "podcast",
       "title": "How to Use Perplexity AI to Check Any Claim",
@@ -230,18 +242,6 @@
       "summary": "Gemini rewards people who use the tools, not the chat box. Today’s Paragon AI MAG guide: the 7 tricks, the December 17 Gems deadline, and why free Gemini got shallower in October. Verdict:…",
       "source": "Substack",
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/XPsqtE6CB_g"
-    },
-    {
-      "id": "redcircle-d3bc7f7c-2e2a-45dc-8f62-f422f7e21f48",
-      "type": "podcast",
-      "title": "How to Use Gemini AI: 7 Tricks Most People Miss",
-      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/8ba58e65-be4a-43c7-b1d7-3f1406242230",
-      "publishedAt": "2026-12-16T11:31:55.000Z",
-      "summary": "Paragon AI MAG — How to use Gemini AI properly: Deep Research, the @ sign for Gmail and Drive, Canvas, Live, Skills — and the December 17 Gems deletion that can eat your files tonight.…",
-      "source": "RedCircle",
-      "image": "https://media.redcircle.com/images/2026/12/16/12/9507a007-d4d5-4e86-afd0-c626cde2901f_podcast-cover.jpg",
-      "audio": "https://audio4.redcircle.com/episodes/8ba58e65-be4a-43c7-b1d7-3f1406242230/stream.mp3",
-      "duration": "2962"
     },
     {
       "id": "substack-https://paragonaimag.substack.com/p/how-to-detect-ai-text-the-61-trap",
