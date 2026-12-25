@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T13:43:00.914Z",
+  "updatedAt": "2026-12-25T22:52:28.433Z",
   "items": [
     {
       "id": "redcircle-a4b50949-66b7-486a-869c-123a8a053cd7",
@@ -12,6 +12,16 @@
       "image": "https://media.redcircle.com/images/2026/12/25/12/83e2cc65-7fff-40e1-bfff-e5728da54675_podcast-cover.jpg",
       "audio": "https://audio4.redcircle.com/episodes/1f89ee0c-676f-4a22-990a-bf25b5f52724/stream.mp3",
       "duration": "3373"
+    },
+    {
+      "id": "substack-https://paragonaimag.substack.com/p/best-ai-tools-2027-7-picks-by-job",
+      "type": "article",
+      "title": "Best AI Tools 2027: 7 Picks by Job",
+      "url": "https://paragonaimag.substack.com/p/best-ai-tools-2027-7-picks-by-job",
+      "publishedAt": "2026-12-25T12:28:47.000Z",
+      "summary": "Watch the full video: By Paragon AI MAG — a new AI guide every day. Subscribe free so you never miss an episode. Thanks for reading! Subscribe for free to receive new posts and support my…",
+      "source": "Substack",
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/70Bs5eCI51s"
     },
     {
       "id": "youtube-W312LRfxtzM",
@@ -46,6 +56,16 @@
       "image": "https://media.redcircle.com/images/2026/12/24/12/0459b2cc-bb00-4a8a-84e7-3a808d1e7f01_podcast-cover.jpg",
       "audio": "https://audio4.redcircle.com/episodes/d6f2d414-7946-478b-b593-890fd1c93bf4/stream.mp3",
       "duration": "3922"
+    },
+    {
+      "id": "substack-https://paragonaimag.substack.com/p/how-to-use-grok-ai-free-fast-real",
+      "type": "article",
+      "title": "How to Use Grok AI: Free, Fast, Real-Time",
+      "url": "https://paragonaimag.substack.com/p/how-to-use-grok-ai-free-fast-real",
+      "publishedAt": "2026-12-24T12:29:01.000Z",
+      "summary": "a new AI guide every day. Grok is free, and it reads X live. No other big AI does that. In one 766-query study it was also wrong or partly wrong about 4 times in 10 on viral claims. Both…",
+      "source": "Substack",
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/3ysI4wz3Vy4"
     },
     {
       "id": "youtube-LG12X0ReP4k",
@@ -232,26 +252,6 @@
       "summary": "Claude’s newest model, Fable 5.2, ranks number one for writing and for building apps. It launched on November 9, 2026, alongside a restricted twin, Mythos 5.2, that most people cannot use.…",
       "source": "Substack",
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/v4hnUSEMy38"
-    },
-    {
-      "id": "substack-https://paragonaimag.substack.com/p/how-to-use-gemini-ai-7-tricks-most",
-      "type": "article",
-      "title": "How to Use Gemini AI: 7 Tricks Most People Miss",
-      "url": "https://paragonaimag.substack.com/p/how-to-use-gemini-ai-7-tricks-most",
-      "publishedAt": "2026-12-16T12:27:25.000Z",
-      "summary": "Gemini rewards people who use the tools, not the chat box. Today’s Paragon AI MAG guide: the 7 tricks, the December 17 Gems deadline, and why free Gemini got shallower in October. Verdict:…",
-      "source": "Substack",
-      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/XPsqtE6CB_g"
-    },
-    {
-      "id": "substack-https://paragonaimag.substack.com/p/how-to-detect-ai-text-the-61-trap",
-      "type": "article",
-      "title": "How to Detect AI Text: The 61% Trap",
-      "url": "https://paragonaimag.substack.com/p/how-to-detect-ai-text-the-61-trap",
-      "publishedAt": "2026-12-14T12:30:02.000Z",
-      "summary": "Vanderbilt’s arithmetic should end the ‘99% accurate’ debate: a 1% AI-detector error rate across 75,000 papers is ~750 wrongly flagged students a year. Today’s Paragon AI MAG episode — How…",
-      "source": "Substack",
-      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/u74Uatr63hU"
     }
   ]
 }
