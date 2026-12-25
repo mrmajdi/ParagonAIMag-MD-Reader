@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-25T05:57:48.384Z",
+  "updatedAt": "2026-12-25T13:43:00.914Z",
   "items": [
+    {
+      "id": "redcircle-a4b50949-66b7-486a-869c-123a8a053cd7",
+      "type": "podcast",
+      "title": "Best AI Tools 2027: 7 Picks by Job",
+      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/1f89ee0c-676f-4a22-990a-bf25b5f52724",
+      "publishedAt": "2026-12-25T12:40:13.000Z",
+      "summary": "Paragon AI MAG — a new AI guide every day. Follow Paragon AI MAG so you never miss an episode. All seven AI jobs — think, research, write, design, video, voice and music — now have a real…",
+      "source": "RedCircle",
+      "image": "https://media.redcircle.com/images/2026/12/25/12/83e2cc65-7fff-40e1-bfff-e5728da54675_podcast-cover.jpg",
+      "audio": "https://audio4.redcircle.com/episodes/1f89ee0c-676f-4a22-990a-bf25b5f52724/stream.mp3",
+      "duration": "3373"
+    },
+    {
+      "id": "youtube-W312LRfxtzM",
+      "type": "video",
+      "title": "Best AI Tools 2027: 7 Picks by Job #Shorts",
+      "url": "https://www.youtube.com/shorts/W312LRfxtzM",
+      "publishedAt": "2026-12-25T12:19:01.000Z",
+      "summary": "Seven AI jobs, every one free to start — a full stack for $0/month. Full guide: https://youtu.be/70Bs5eCI51s Follow Paragon AI MAG for a new AI guide every day.",
+      "source": "YouTube",
+      "image": "https://i4.ytimg.com/vi/W312LRfxtzM/hqdefault.jpg",
+      "videoId": "W312LRfxtzM"
+    },
+    {
+      "id": "youtube-70Bs5eCI51s",
+      "type": "video",
+      "title": "Best AI Tools 2027: 7 Picks by Job",
+      "url": "https://www.youtube.com/watch?v=70Bs5eCI51s",
+      "publishedAt": "2026-12-25T12:17:44.000Z",
+      "summary": "Best AI tools for 2027, picked by job — not by logo. All seven AI jobs (think, research, write, design, video, voice, music) now have a real free plan, so a full AI stack can cost exactly…",
+      "source": "YouTube",
+      "image": "https://i4.ytimg.com/vi/70Bs5eCI51s/hqdefault.jpg",
+      "videoId": "70Bs5eCI51s"
+    },
     {
       "id": "redcircle-c4d8814d-b9c3-4fa7-b62b-aa2969778146",
       "type": "podcast",
@@ -146,28 +180,6 @@
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/vf0vcbBXLPs"
     },
     {
-      "id": "youtube-LBhY1RA5Cwk",
-      "type": "video",
-      "title": "ChatGPT now drives your PC while you talk #OpenAISkydive #ParagonAIMAG",
-      "url": "https://www.youtube.com/shorts/LBhY1RA5Cwk",
-      "publishedAt": "2026-12-21T09:58:08.000Z",
-      "summary": "ChatGPT now drives your PC while you talk. OpenAI claims 17x faster — nobody independent has verified it yet. Full Paragon AI MAG guide: https://youtu.be/vf0vcbBXLPs Follow Paragon AI MAG…",
-      "source": "YouTube",
-      "image": "https://i1.ytimg.com/vi/LBhY1RA5Cwk/hqdefault.jpg",
-      "videoId": "LBhY1RA5Cwk"
-    },
-    {
-      "id": "youtube-vf0vcbBXLPs",
-      "type": "video",
-      "title": "Skydive Explained: ChatGPT Drives Your PC",
-      "url": "https://www.youtube.com/watch?v=vf0vcbBXLPs",
-      "publishedAt": "2026-12-21T09:56:35.000Z",
-      "summary": "Skydive explained: ChatGPT now watches your whole screen live and drives your Mac or Windows PC while you talk. Launched December 14 on Mac, December 18 on Windows. Paragon AI MAG tested…",
-      "source": "YouTube",
-      "image": "https://i3.ytimg.com/vi/vf0vcbBXLPs/hqdefault.jpg",
-      "videoId": "vf0vcbBXLPs"
-    },
-    {
       "id": "redcircle-b941942e-d30b-40bd-bb67-5f8029c4118a",
       "type": "podcast",
       "title": "How to Use Microsoft Copilot: Save 1h 42m a Week",
@@ -210,18 +222,6 @@
       "summary": "Series 8, Episode 7 (2026-12-18). Verdict: 🟡 WATCHING. Watch the video: Perplexity is the AI search engine that shows its sources under every answer. In the biggest independent test, it…",
       "source": "Substack",
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/d1Jps764h5w"
-    },
-    {
-      "id": "redcircle-4c33da04-b97a-48c2-b488-ea2feeca00c9",
-      "type": "podcast",
-      "title": "How to Use Claude AI: 7 Tricks Most People Miss",
-      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/62d40905-af59-454c-9de0-bb110f398af9",
-      "publishedAt": "2026-12-17T13:10:44.000Z",
-      "summary": "Paragon AI MAG — How to use Claude AI properly: Projects, Artifacts, the model ladder, a 500-page memory, connectors, Skills, Duet — and why the best model costs extra even on Pro. Verdict:…",
-      "source": "RedCircle",
-      "image": "https://media.redcircle.com/images/2026/12/17/13/4bce4085-4428-4d8f-bba6-d5fc7bd220be_podcast-cover.jpg",
-      "audio": "https://audio4.redcircle.com/episodes/62d40905-af59-454c-9de0-bb110f398af9/stream.mp3",
-      "duration": "1248"
     },
     {
       "id": "substack-https://paragonaimag.substack.com/p/how-to-use-claude-ai-7-tricks-most",
