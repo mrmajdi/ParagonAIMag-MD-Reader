@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-12-26T05:50:44.772Z",
+  "updatedAt": "2026-12-26T12:59:16.608Z",
   "items": [
+    {
+      "id": "redcircle-16ad89c2-be3e-4913-a4a7-b7c921db4b92",
+      "type": "podcast",
+      "title": "How to Use Codex — No Coding Needed",
+      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/cbe41f06-1abd-44bf-afe6-1479c683c4db",
+      "publishedAt": "2026-12-26T12:33:30.000Z",
+      "summary": "Paragon AI MAG. Follow Paragon AI MAG so you never miss an episode. How to use Codex with no coding at all — the four file jobs, skills, automations, safety rules, limits math and a…",
+      "source": "RedCircle",
+      "image": "https://media.redcircle.com/images/2026/12/26/12/268546fd-2357-4c30-9b3d-5c755f6bee48_podcast-cover.jpg",
+      "audio": "https://audio4.redcircle.com/episodes/cbe41f06-1abd-44bf-afe6-1479c683c4db/stream.mp3",
+      "duration": "2784"
+    },
+    {
+      "id": "substack-https://paragonaimag.substack.com/p/how-to-use-codex-no-coding-needed",
+      "type": "article",
+      "title": "How to Use Codex — No Coding Needed",
+      "url": "https://paragonaimag.substack.com/p/how-to-use-codex-no-coding-needed",
+      "publishedAt": "2026-12-26T12:23:26.000Z",
+      "summary": "One sentence merged five spreadsheets that never matched. This week Paragon AI MAG explains how non-coders use Codex safely — and where it silently goes wrong. Subscribe free to Paragon AI…",
+      "source": "Substack",
+      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/n3mVDLcKTss"
+    },
+    {
+      "id": "youtube-D5J8f9s0l4E",
+      "type": "video",
+      "title": "How to Use Codex — No Coding Needed #Shorts",
+      "url": "https://www.youtube.com/shorts/D5J8f9s0l4E",
+      "publishedAt": "2026-12-26T12:19:18.000Z",
+      "summary": "1 in 5 Codex users is not a programmer. One sentence merged five messy spreadsheets — no code. But there is one rule you must never break. Full video on YouTube:…",
+      "source": "YouTube",
+      "image": "https://i1.ytimg.com/vi/D5J8f9s0l4E/hqdefault.jpg",
+      "videoId": "D5J8f9s0l4E"
+    },
+    {
+      "id": "youtube-n3mVDLcKTss",
+      "type": "video",
+      "title": "How to Use Codex — No Coding Needed",
+      "url": "https://www.youtube.com/watch?v=n3mVDLcKTss",
+      "publishedAt": "2026-12-26T12:18:07.000Z",
+      "summary": "How to use Codex without writing any code: about 1 in 5 Codex users is not a programmer — roughly a million people using OpenAI's coding agent for reports, spreadsheets and research.…",
+      "source": "YouTube",
+      "image": "https://i3.ytimg.com/vi/n3mVDLcKTss/hqdefault.jpg",
+      "videoId": "n3mVDLcKTss"
+    },
     {
       "id": "redcircle-a4b50949-66b7-486a-869c-123a8a053cd7",
       "type": "podcast",
@@ -156,26 +200,16 @@
       "videoId": "fGNlzxmOU1s"
     },
     {
-      "id": "youtube-EyYeN-z3f2I",
-      "type": "video",
-      "title": "DeepSeek is free, but since November it has a hidden daily limit it never published.",
-      "url": "https://www.youtube.com/shorts/EyYeN-z3f2I",
-      "publishedAt": "2026-12-21T16:36:59.000Z",
-      "summary": "DeepSeek is free, but since November it has a hidden daily limit it never published. Full Paragon AI MAG guide on the channel. Follow Paragon AI MAG for a tested AI guide every day.…",
-      "source": "YouTube",
-      "image": "https://i2.ytimg.com/vi/EyYeN-z3f2I/hqdefault.jpg",
-      "videoId": "EyYeN-z3f2I"
-    },
-    {
-      "id": "youtube-toMXQ1cGDJU",
-      "type": "video",
+      "id": "redcircle-0d9b2479-d7a8-4e5d-9e63-df40f78254ed",
+      "type": "podcast",
       "title": "DeepSeek Is Free: What It Beats Paid AI At",
       "url": "https://www.youtube.com/watch?v=toMXQ1cGDJU",
-      "publishedAt": "2026-12-21T16:34:54.000Z",
-      "summary": "DeepSeek is free — but free changed in November. The new V4.1-Flash-1214 model landed December 14, 2026 on web, app and API, with no paid consumer plan while rivals charge about $20 a…",
-      "source": "YouTube",
-      "image": "https://i1.ytimg.com/vi/toMXQ1cGDJU/hqdefault.jpg",
-      "videoId": "toMXQ1cGDJU"
+      "publishedAt": "2026-12-21T19:00:50.000Z",
+      "summary": "DeepSeek is free — but free changed in November. The December 14 V4.1-Flash-1214 model, the unpublished daily quota, $0.15/$0.60 per million API pricing and the 33x gap to Claude Opus,…",
+      "source": "RedCircle",
+      "image": "https://media.redcircle.com/images/2026/12/21/19/915053de-81eb-4a2b-84ba-e11b9f0a79fb_podcast-cover.jpg",
+      "audio": "https://audio4.redcircle.com/episodes/42d470cb-e225-44d0-a941-dc28e47f66d4/stream.mp3",
+      "duration": "3083"
     },
     {
       "id": "redcircle-40c6a888-b304-41de-9c59-9ca8ad4d3d11",
@@ -222,18 +256,6 @@
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/khliAlApRXQ"
     },
     {
-      "id": "redcircle-0efd7bf0-1fcc-463a-ad3f-e4560c07490d",
-      "type": "podcast",
-      "title": "How to Use Perplexity AI to Check Any Claim",
-      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/e2777ae4-71f5-4946-91b0-76ffdb9005bd",
-      "publishedAt": "2026-12-18T13:00:13.000Z",
-      "summary": "Paragon AI MAG — How to use Perplexity AI to check any claim: the 37% citation test, the five-step checking method, free vs Pro vs Max, Research mode, Projects, Comet and Computer credits.…",
-      "source": "RedCircle",
-      "image": "https://media.redcircle.com/images/2026/12/18/13/1043ff56-2716-4df4-a3fc-c6b667770cc2_podcast-cover.jpg",
-      "audio": "https://audio4.redcircle.com/episodes/e2777ae4-71f5-4946-91b0-76ffdb9005bd/stream.mp3",
-      "duration": "3093"
-    },
-    {
       "id": "substack-https://paragonaimag.substack.com/p/how-to-use-perplexity-ai-to-check",
       "type": "article",
       "title": "How to Use Perplexity AI to Check Any Claim",
@@ -242,16 +264,6 @@
       "summary": "Series 8, Episode 7 (2026-12-18). Verdict: 🟡 WATCHING. Watch the video: Perplexity is the AI search engine that shows its sources under every answer. In the biggest independent test, it…",
       "source": "Substack",
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/d1Jps764h5w"
-    },
-    {
-      "id": "substack-https://paragonaimag.substack.com/p/how-to-use-claude-ai-7-tricks-most",
-      "type": "article",
-      "title": "How to Use Claude AI: 7 Tricks Most People Miss",
-      "url": "https://paragonaimag.substack.com/p/how-to-use-claude-ai-7-tricks-most",
-      "publishedAt": "2026-12-17T12:48:04.000Z",
-      "summary": "Claude’s newest model, Fable 5.2, ranks number one for writing and for building apps. It launched on November 9, 2026, alongside a restricted twin, Mythos 5.2, that most people cannot use.…",
-      "source": "Substack",
-      "image": "https://substackcdn.com/image/youtube/w_728,c_limit/v4hnUSEMy38"
     }
   ]
 }
