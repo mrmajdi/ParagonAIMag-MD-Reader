@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-27T05:41:43.221Z",
+  "updatedAt": "2026-12-27T13:12:33.729Z",
   "items": [
+    {
+      "id": "redcircle-60461f3c-d0cd-49cb-875e-542aa79fcd16",
+      "type": "podcast",
+      "title": "How to Make a Game with AI for Free",
+      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/3e02a9a3-8942-4faa-bd47-e7b246615864",
+      "publishedAt": "2026-12-27T13:00:36.000Z",
+      "summary": "Paragon AI MAG — How to make a game with AI for free — the three free doors, credit math, licence traps, the prompt workflow, publishing fees and the $824 median reality. Follow Paragon AI…",
+      "source": "RedCircle",
+      "audio": "https://audio4.redcircle.com/episodes/3e02a9a3-8942-4faa-bd47-e7b246615864/stream.mp3",
+      "duration": "3410"
+    },
+    {
+      "id": "youtube-JZeQfvfIURk",
+      "type": "video",
+      "title": "How to Make a Game with AI for Free #Shorts",
+      "url": "https://www.youtube.com/shorts/JZeQfvfIURk",
+      "publishedAt": "2026-12-27T12:30:21.000Z",
+      "summary": "1.3 million people published 300,000+ AI-built games before Roblox Build even launched in the US. Three free doors exist — but one of them means you don't own your game. Full video on…",
+      "source": "YouTube",
+      "image": "https://i3.ytimg.com/vi/JZeQfvfIURk/hqdefault.jpg",
+      "videoId": "JZeQfvfIURk"
+    },
+    {
+      "id": "youtube-kscSSh1o0E8",
+      "type": "video",
+      "title": "How to Make a Game with AI for Free",
+      "url": "https://www.youtube.com/watch?v=kscSSh1o0E8",
+      "publishedAt": "2026-12-27T12:27:41.000Z",
+      "summary": "How to make a game with AI for free, no coding: Roblox says 1.3 million people published over 300,000 AI-built games before its US launch — creators need only be nine years old, with an age…",
+      "source": "YouTube",
+      "image": "https://i4.ytimg.com/vi/kscSSh1o0E8/hqdefault.jpg",
+      "videoId": "kscSSh1o0E8"
+    },
     {
       "id": "redcircle-16ad89c2-be3e-4913-a4a7-b7c921db4b92",
       "type": "podcast",
@@ -134,17 +167,6 @@
       "videoId": "ghcWl5le90k"
     },
     {
-      "id": "youtube-uJBXGyOvteE",
-      "type": "video",
-      "title": "Best AI Subscription: ChatGPT, Claude or Gemini?",
-      "url": "https://www.youtube.com/watch?v=uJBXGyOvteE",
-      "publishedAt": "2026-12-23T12:47:37.000Z",
-      "summary": "Best AI subscription in December 2026: ChatGPT Plus, Claude Pro and Google AI Pro all cost about $20 — so which $20 actually wins? We compare exact prices, the hidden 5-hour and weekly…",
-      "source": "YouTube",
-      "image": "https://i2.ytimg.com/vi/uJBXGyOvteE/hqdefault.jpg",
-      "videoId": "uJBXGyOvteE"
-    },
-    {
       "id": "redcircle-332acf66-3228-4ee3-95f7-db4a08084aec",
       "type": "podcast",
       "title": "Best AI Subscription: ChatGPT, Claude or Gemini?",
@@ -189,17 +211,6 @@
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/K1vQwIW701U"
     },
     {
-      "id": "youtube-fGNlzxmOU1s",
-      "type": "video",
-      "title": "ChatGPT Makes Videos Now: By Writing Code",
-      "url": "https://www.youtube.com/shorts/fGNlzxmOU1s",
-      "publishedAt": "2026-12-22T12:21:06.000Z",
-      "summary": "ChatGPT makes videos again, but there is no video model inside it. Since 11 Dec 2026 it writes code that builds the scene and renders the MP4. Full breakdown on Paragon AI MAG:…",
-      "source": "YouTube",
-      "image": "https://i3.ytimg.com/vi/fGNlzxmOU1s/hqdefault.jpg",
-      "videoId": "fGNlzxmOU1s"
-    },
-    {
       "id": "redcircle-0d9b2479-d7a8-4e5d-9e63-df40f78254ed",
       "type": "podcast",
       "title": "DeepSeek Is Free: What It Beats Paid AI At",
@@ -232,18 +243,6 @@
       "summary": "ChatGPT can now drive your computer while you talk — and a recorded voice command opened a webpage through it in 2.6 seconds. Today’s Paragon AI MAG guide: how Skydive works, safe setup,…",
       "source": "Substack",
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/vf0vcbBXLPs"
-    },
-    {
-      "id": "redcircle-b941942e-d30b-40bd-bb67-5f8029c4118a",
-      "type": "podcast",
-      "title": "How to Use Microsoft Copilot: Save 1h 42m a Week",
-      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/47c4baa0-2adb-4810-8f22-fc5cda165b9d",
-      "publishedAt": "2026-12-19T12:35:42.000Z",
-      "summary": "Paragon AI MAG - How to Use Microsoft Copilot: Save 1h 42m a Week. Follow Paragon AI MAG so you never miss an episode. How to use Microsoft Copilot: the 1h 42m-a-week UK test, the…",
-      "source": "RedCircle",
-      "image": "https://media.redcircle.com/images/2026/12/19/12/2fd2c759-8bd3-4676-84da-1bb49b826c98_podcast-cover.jpg",
-      "audio": "https://audio4.redcircle.com/episodes/47c4baa0-2adb-4810-8f22-fc5cda165b9d/stream.mp3",
-      "duration": "2263"
     },
     {
       "id": "substack-https://paragonaimag.substack.com/p/how-to-use-microsoft-copilot-save",
