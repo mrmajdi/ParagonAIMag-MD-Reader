@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-29T07:02:26.195Z",
+  "updatedAt": "2026-12-29T19:56:40.587Z",
   "items": [
+    {
+      "id": "redcircle-0fc59107-def1-4fe4-919c-a50f83efc8f4",
+      "type": "podcast",
+      "title": "How to Learn AI for Free in 2027",
+      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/1e42f338-b321-451c-a61a-521c36c096e2",
+      "publishedAt": "2026-12-29T12:30:33.000Z",
+      "summary": "Paragon AI MAG — How to learn AI for free in 2027 — every genuinely free course from Harvard to Kaggle with hours and certificate conditions, the trial traps, three paths by goal and three…",
+      "source": "RedCircle",
+      "image": "https://media.redcircle.com/images/2026/12/29/12/298a22d8-06c7-4b55-a2d7-b66d010a7242_podcast-cover.jpg",
+      "audio": "https://audio4.redcircle.com/episodes/1e42f338-b321-451c-a61a-521c36c096e2/stream.mp3",
+      "duration": "3332"
+    },
+    {
+      "id": "youtube-xSPJFx8V6vU",
+      "type": "video",
+      "title": "How to Learn AI for Free in 2027 #Shorts",
+      "url": "https://www.youtube.com/shorts/xSPJFx8V6vU",
+      "publishedAt": "2026-12-29T12:17:49.000Z",
+      "summary": "51% of AI job postings are now outside IT — and Harvard, Google and Anthropic teach AI for free. But which \"free\" certificates are a trial in disguise? Full video on YouTube:…",
+      "source": "YouTube",
+      "image": "https://i1.ytimg.com/vi/xSPJFx8V6vU/hqdefault.jpg",
+      "videoId": "xSPJFx8V6vU"
+    },
+    {
+      "id": "youtube-wepxk7eGG0w",
+      "type": "video",
+      "title": "How to Learn AI for Free in 2027",
+      "url": "https://www.youtube.com/watch?v=wepxk7eGG0w",
+      "publishedAt": "2026-12-29T12:16:23.000Z",
+      "summary": "How to learn AI for free in 2027: 51% of AI job postings are now outside IT, and postings asking for AI skills advertise 28% higher pay — nearly $18,000 a year (Lightcast, July 2025).…",
+      "source": "YouTube",
+      "image": "https://i4.ytimg.com/vi/wepxk7eGG0w/hqdefault.jpg",
+      "videoId": "wepxk7eGG0w"
+    },
     {
       "id": "redcircle-ebdab28e-14d5-4f3d-bcac-cff4781f9560",
       "type": "podcast",
@@ -12,6 +46,28 @@
       "image": "https://media.redcircle.com/images/2026/12/28/12/bcb3e6dd-6272-4477-a720-f6daafecd6ef_podcast-cover.jpg",
       "audio": "https://audio4.redcircle.com/episodes/2fad1b61-8270-4391-b0d5-4baee7e7873b/stream.mp3",
       "duration": "3976"
+    },
+    {
+      "id": "youtube-9mYrG7_MovU",
+      "type": "video",
+      "title": "Are AI Certifications Worth It in 2027? #Shorts",
+      "url": "https://www.youtube.com/shorts/9mYrG7_MovU",
+      "publishedAt": "2026-12-28T12:33:36.000Z",
+      "summary": "In 43,480 AI-engineering job postings, the most-mentioned certification appeared in just 1.3%. AI skills pay 28–62% more — but is the badge worth $0 or $799? Full video on YouTube:…",
+      "source": "YouTube",
+      "image": "https://i2.ytimg.com/vi/9mYrG7_MovU/hqdefault.jpg",
+      "videoId": "9mYrG7_MovU"
+    },
+    {
+      "id": "youtube-h3LmsKHTva4",
+      "type": "video",
+      "title": "Are AI Certifications Worth It in 2027?",
+      "url": "https://www.youtube.com/watch?v=h3LmsKHTva4",
+      "publishedAt": "2026-12-28T12:31:22.000Z",
+      "summary": "Are AI certifications worth it in 2027? In 43,480 AI-engineering job postings, the most-mentioned certification appeared in just 1.3% — about one posting in 77. Paragon AI MAG checks what…",
+      "source": "YouTube",
+      "image": "https://i1.ytimg.com/vi/h3LmsKHTva4/hqdefault.jpg",
+      "videoId": "h3LmsKHTva4"
     },
     {
       "id": "redcircle-60461f3c-d0cd-49cb-875e-542aa79fcd16",
@@ -113,28 +169,6 @@
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/70Bs5eCI51s"
     },
     {
-      "id": "youtube-W312LRfxtzM",
-      "type": "video",
-      "title": "Best AI Tools 2027: 7 Picks by Job #Shorts",
-      "url": "https://www.youtube.com/shorts/W312LRfxtzM",
-      "publishedAt": "2026-12-25T12:19:01.000Z",
-      "summary": "Seven AI jobs, every one free to start — a full stack for $0/month. Full guide: https://youtu.be/70Bs5eCI51s Follow Paragon AI MAG for a new AI guide every day.",
-      "source": "YouTube",
-      "image": "https://i4.ytimg.com/vi/W312LRfxtzM/hqdefault.jpg",
-      "videoId": "W312LRfxtzM"
-    },
-    {
-      "id": "youtube-70Bs5eCI51s",
-      "type": "video",
-      "title": "Best AI Tools 2027: 7 Picks by Job",
-      "url": "https://www.youtube.com/watch?v=70Bs5eCI51s",
-      "publishedAt": "2026-12-25T12:17:44.000Z",
-      "summary": "Best AI tools for 2027, picked by job — not by logo. All seven AI jobs (think, research, write, design, video, voice, music) now have a real free plan, so a full AI stack can cost exactly…",
-      "source": "YouTube",
-      "image": "https://i4.ytimg.com/vi/70Bs5eCI51s/hqdefault.jpg",
-      "videoId": "70Bs5eCI51s"
-    },
-    {
       "id": "redcircle-c4d8814d-b9c3-4fa7-b62b-aa2969778146",
       "type": "podcast",
       "title": "How to Use Grok AI: Free, Fast, Real-Time",
@@ -155,28 +189,6 @@
       "summary": "a new AI guide every day. Grok is free, and it reads X live. No other big AI does that. In one 766-query study it was also wrong or partly wrong about 4 times in 10 on viral claims. Both…",
       "source": "Substack",
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/3ysI4wz3Vy4"
-    },
-    {
-      "id": "youtube-LG12X0ReP4k",
-      "type": "video",
-      "title": "How to Use Grok AI: Free, Fast, Real-Time",
-      "url": "https://www.youtube.com/shorts/LG12X0ReP4k",
-      "publishedAt": "2026-12-24T12:18:14.000Z",
-      "summary": "Grok is FREE and reads X live — but verify before you share. Full guide: https://youtu.be/3ysI4wz3Vy4 Follow Paragon AI MAG for a new AI guide every day.",
-      "source": "YouTube",
-      "image": "https://i1.ytimg.com/vi/LG12X0ReP4k/hqdefault.jpg",
-      "videoId": "LG12X0ReP4k"
-    },
-    {
-      "id": "youtube-ghcWl5le90k",
-      "type": "video",
-      "title": "Which $20 AI wins — ChatGPT, Claude or Gemini?",
-      "url": "https://www.youtube.com/shorts/ghcWl5le90k",
-      "publishedAt": "2026-12-23T12:48:52.000Z",
-      "summary": "Which $20 AI wins — ChatGPT, Claude or Gemini? Same price, different value. Full guide on Paragon AI MAG: https://youtu.be/uJBXGyOvteE Follow Paragon AI MAG for a new test every day.",
-      "source": "YouTube",
-      "image": "https://i4.ytimg.com/vi/ghcWl5le90k/hqdefault.jpg",
-      "videoId": "ghcWl5le90k"
     },
     {
       "id": "redcircle-332acf66-3228-4ee3-95f7-db4a08084aec",
@@ -221,18 +233,6 @@
       "summary": "22 December 2026. Verdict: 🟡 WATCHING. ChatGPT makes videos again — but not with a video model. Since 11 December 2026 it writes code that builds the scene and renders the MP4. ## The…",
       "source": "Substack",
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/K1vQwIW701U"
-    },
-    {
-      "id": "redcircle-0d9b2479-d7a8-4e5d-9e63-df40f78254ed",
-      "type": "podcast",
-      "title": "DeepSeek Is Free: What It Beats Paid AI At",
-      "url": "https://www.youtube.com/watch?v=toMXQ1cGDJU",
-      "publishedAt": "2026-12-21T19:00:50.000Z",
-      "summary": "DeepSeek is free — but free changed in November. The December 14 V4.1-Flash-1214 model, the unpublished daily quota, $0.15/$0.60 per million API pricing and the 33x gap to Claude Opus,…",
-      "source": "RedCircle",
-      "image": "https://media.redcircle.com/images/2026/12/21/19/915053de-81eb-4a2b-84ba-e11b9f0a79fb_podcast-cover.jpg",
-      "audio": "https://audio4.redcircle.com/episodes/42d470cb-e225-44d0-a941-dc28e47f66d4/stream.mp3",
-      "duration": "3083"
     },
     {
       "id": "substack-https://paragonaimag.substack.com/p/skydive-explained-chatgpt-drives",
