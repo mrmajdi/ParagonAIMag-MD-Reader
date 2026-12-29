@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-28T06:24:15.962Z",
+  "updatedAt": "2026-12-29T07:02:26.195Z",
   "items": [
+    {
+      "id": "redcircle-ebdab28e-14d5-4f3d-bcac-cff4781f9560",
+      "type": "podcast",
+      "title": "Are AI Certifications Worth It in 2027?",
+      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/2fad1b61-8270-4391-b0d5-4baee7e7873b",
+      "publishedAt": "2026-12-28T12:50:08.000Z",
+      "summary": "Paragon AI MAG — Series 8, Episode 17.Follow Paragon AI MAG so you never miss an episode.Are AI certifications worth it in 2027? Employers, pay premiums, the $0–$799 price list, retired…",
+      "source": "RedCircle",
+      "image": "https://media.redcircle.com/images/2026/12/28/12/bcb3e6dd-6272-4477-a720-f6daafecd6ef_podcast-cover.jpg",
+      "audio": "https://audio4.redcircle.com/episodes/2fad1b61-8270-4391-b0d5-4baee7e7873b/stream.mp3",
+      "duration": "3976"
+    },
     {
       "id": "redcircle-60461f3c-d0cd-49cb-875e-542aa79fcd16",
       "type": "podcast",
@@ -221,18 +233,6 @@
       "image": "https://media.redcircle.com/images/2026/12/21/19/915053de-81eb-4a2b-84ba-e11b9f0a79fb_podcast-cover.jpg",
       "audio": "https://audio4.redcircle.com/episodes/42d470cb-e225-44d0-a941-dc28e47f66d4/stream.mp3",
       "duration": "3083"
-    },
-    {
-      "id": "redcircle-40c6a888-b304-41de-9c59-9ca8ad4d3d11",
-      "type": "podcast",
-      "title": "Skydive Explained: ChatGPT Drives Your PC",
-      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/5a77f7da-3f2e-44cb-9d63-d5ff6f2e54f6",
-      "publishedAt": "2026-12-21T10:10:41.000Z",
-      "summary": "Paragon AI MAG — Skydive explained: ChatGPT watches your screen live and drives your Mac or Windows PC. Follow Paragon AI MAG so you never miss an episode. The 17x and 26x speed claims,…",
-      "source": "RedCircle",
-      "image": "https://media.redcircle.com/images/2026/12/21/10/b5179cc6-7cdc-4504-8dc9-8b9a60926129_podcast-cover.jpg",
-      "audio": "https://audio4.redcircle.com/episodes/5a77f7da-3f2e-44cb-9d63-d5ff6f2e54f6/stream.mp3",
-      "duration": "3135"
     },
     {
       "id": "substack-https://paragonaimag.substack.com/p/skydive-explained-chatgpt-drives",
