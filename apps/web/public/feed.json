@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-30T06:19:56.226Z",
+  "updatedAt": "2026-12-30T23:28:51.761Z",
   "items": [
+    {
+      "id": "redcircle-17a92d4f-8e55-4cbb-b0d1-4de873874e6b",
+      "type": "podcast",
+      "title": "How to Edit Videos With AI",
+      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/008bf9f9-2c3d-49d5-a103-9cee8c70658a",
+      "publishedAt": "2026-12-30T12:40:43.000Z",
+      "summary": "Paragon AI MAG — one practical AI episode every day. Follow Paragon AI MAG so you never miss an episode. How to edit videos with ai — 86% of creators use creative generative AI and editing…",
+      "source": "RedCircle",
+      "image": "https://media.redcircle.com/images/2026/12/30/12/b09c1ecd-7679-419c-b57e-34013f102d2e_podcast-cover.jpg",
+      "audio": "https://audio4.redcircle.com/episodes/008bf9f9-2c3d-49d5-a103-9cee8c70658a/stream.mp3",
+      "duration": "2778"
+    },
+    {
+      "id": "youtube-o-nNDmd3QS0",
+      "type": "video",
+      "title": "How to Edit Videos With AI #Shorts",
+      "url": "https://www.youtube.com/shorts/o-nNDmd3QS0",
+      "publishedAt": "2026-12-30T12:21:38.000Z",
+      "summary": "86% of creators use generative AI — and editing is the top use at 55%. Delete words from a transcript and the video cuts itself. But what does one generated second really cost? Full video…",
+      "source": "YouTube",
+      "image": "https://i4.ytimg.com/vi/o-nNDmd3QS0/hqdefault.jpg",
+      "videoId": "o-nNDmd3QS0"
+    },
+    {
+      "id": "youtube-ajbrw70YO8Q",
+      "type": "video",
+      "title": "How to Edit Videos With AI",
+      "url": "https://www.youtube.com/watch?v=ajbrw70YO8Q",
+      "publishedAt": "2026-12-30T12:20:02.000Z",
+      "summary": "How to edit videos with ai: 86% of creators now actively use creative generative AI, and editing and enhancement is the top use at 55%, reported (Adobe, October 2025). Paragon AI MAG shows…",
+      "source": "YouTube",
+      "image": "https://i2.ytimg.com/vi/ajbrw70YO8Q/hqdefault.jpg",
+      "videoId": "ajbrw70YO8Q"
+    },
     {
       "id": "redcircle-0fc59107-def1-4fe4-919c-a50f83efc8f4",
       "type": "podcast",
@@ -125,28 +159,6 @@
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/n3mVDLcKTss"
     },
     {
-      "id": "youtube-D5J8f9s0l4E",
-      "type": "video",
-      "title": "How to Use Codex — No Coding Needed #Shorts",
-      "url": "https://www.youtube.com/shorts/D5J8f9s0l4E",
-      "publishedAt": "2026-12-26T12:19:18.000Z",
-      "summary": "1 in 5 Codex users is not a programmer. One sentence merged five messy spreadsheets — no code. But there is one rule you must never break. Full video on YouTube:…",
-      "source": "YouTube",
-      "image": "https://i1.ytimg.com/vi/D5J8f9s0l4E/hqdefault.jpg",
-      "videoId": "D5J8f9s0l4E"
-    },
-    {
-      "id": "youtube-n3mVDLcKTss",
-      "type": "video",
-      "title": "How to Use Codex — No Coding Needed",
-      "url": "https://www.youtube.com/watch?v=n3mVDLcKTss",
-      "publishedAt": "2026-12-26T12:18:07.000Z",
-      "summary": "How to use Codex without writing any code: about 1 in 5 Codex users is not a programmer — roughly a million people using OpenAI's coding agent for reports, spreadsheets and research.…",
-      "source": "YouTube",
-      "image": "https://i3.ytimg.com/vi/n3mVDLcKTss/hqdefault.jpg",
-      "videoId": "n3mVDLcKTss"
-    },
-    {
       "id": "redcircle-a4b50949-66b7-486a-869c-123a8a053cd7",
       "type": "podcast",
       "title": "Best AI Tools 2027: 7 Picks by Job",
@@ -211,18 +223,6 @@
       "summary": "Series 8, Episode 12. Prices are US list prices before tax, checked 23 December 2026. All three charge about twenty dollars, so price decides nothing. Your job decides. ChatGPT Plus is $20…",
       "source": "Substack",
       "image": "https://substackcdn.com/image/fetch/$s_!k3hb!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3fe2582c-2ebe-4e9a-b043-ad8ecaf3893d_400x400.png"
-    },
-    {
-      "id": "redcircle-ebc8db7c-0d98-4f95-8b91-c65f02b969e7",
-      "type": "podcast",
-      "title": "ChatGPT Makes Videos Now: By Writing Code",
-      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/f1a53656-0444-4722-be4d-38adf2abfab6",
-      "publishedAt": "2026-12-22T12:50:53.000Z",
-      "summary": "Paragon AI MAG Follow Paragon AI MAG so you never miss an episode.ChatGPT Makes Videos Now: By Writing Code. No video model inside ChatGPT — since 11 December 2026 GPT-6.3 Astra writes…",
-      "source": "RedCircle",
-      "image": "https://media.redcircle.com/images/2026/12/22/12/2f1538c9-3d5a-4b08-82a0-be2b61bc3c7a_podcast-cover.jpg",
-      "audio": "https://audio4.redcircle.com/episodes/f1a53656-0444-4722-be4d-38adf2abfab6/stream.mp3",
-      "duration": "2577"
     },
     {
       "id": "substack-https://paragonaimag.substack.com/p/chatgpt-makes-videos-now-by-writing",
