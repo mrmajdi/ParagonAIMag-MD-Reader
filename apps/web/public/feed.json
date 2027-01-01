@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2027-01-01T06:50:35.718Z",
+  "updatedAt": "2027-01-01T19:50:30.032Z",
   "items": [
+    {
+      "id": "redcircle-720b4138-b35b-4d12-83e2-1faf79423501",
+      "type": "podcast",
+      "title": "Best Free AI Apps for Your Phone",
+      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/6796bbd3-36b3-4172-8589-ca8e75874a58",
+      "publishedAt": "2027-01-01T12:40:49.000Z",
+      "summary": "Paragon AI MAG — Best free ai apps for your phone: AI got 280 times cheaper in 18 months, reported, and the free ChatGPT + Gemini + Claude stack costs $0 a year versus about $720 paid.…",
+      "source": "RedCircle",
+      "image": "https://media.redcircle.com/images/2027/1/1/12/fe197840-bdba-4eb1-9d80-c53d8c1f311e_podcast-cover.jpg",
+      "audio": "https://audio4.redcircle.com/episodes/6796bbd3-36b3-4172-8589-ca8e75874a58/stream.mp3",
+      "duration": "4167"
+    },
+    {
+      "id": "youtube-ISkqdCBxRmY",
+      "type": "video",
+      "title": "Best Free AI Apps for Your Phone #Shorts",
+      "url": "https://www.youtube.com/shorts/ISkqdCBxRmY",
+      "publishedAt": "2027-01-01T12:21:12.000Z",
+      "summary": "AI got 280 times cheaper in 18 months. The best AI apps for your phone are now free — ChatGPT, Gemini and Claude cost $0 a year versus about $720 paid. But where does each free meter hide?…",
+      "source": "YouTube",
+      "image": "https://i2.ytimg.com/vi/ISkqdCBxRmY/hqdefault.jpg",
+      "videoId": "ISkqdCBxRmY"
+    },
+    {
+      "id": "youtube-iptNQ6yR-H4",
+      "type": "video",
+      "title": "Best Free AI Apps for Your Phone",
+      "url": "https://www.youtube.com/watch?v=iptNQ6yR-H4",
+      "publishedAt": "2027-01-01T12:18:53.000Z",
+      "summary": "Best free ai apps for your phone: AI got 280 times cheaper in 18 months, reported (Stanford AI Index 2025) — so Paragon AI MAG checked every free meter. ChatGPT, Gemini and Claude free cost…",
+      "source": "YouTube",
+      "image": "https://i2.ytimg.com/vi/iptNQ6yR-H4/hqdefault.jpg",
+      "videoId": "iptNQ6yR-H4"
+    },
     {
       "id": "redcircle-a9a85f0f-ff74-432a-8b04-5a76a204ad14",
       "type": "podcast",
@@ -116,28 +150,6 @@
       "duration": "3976"
     },
     {
-      "id": "youtube-9mYrG7_MovU",
-      "type": "video",
-      "title": "Are AI Certifications Worth It in 2027? #Shorts",
-      "url": "https://www.youtube.com/shorts/9mYrG7_MovU",
-      "publishedAt": "2026-12-28T12:33:36.000Z",
-      "summary": "In 43,480 AI-engineering job postings, the most-mentioned certification appeared in just 1.3%. AI skills pay 28–62% more — but is the badge worth $0 or $799? Full video on YouTube:…",
-      "source": "YouTube",
-      "image": "https://i2.ytimg.com/vi/9mYrG7_MovU/hqdefault.jpg",
-      "videoId": "9mYrG7_MovU"
-    },
-    {
-      "id": "youtube-h3LmsKHTva4",
-      "type": "video",
-      "title": "Are AI Certifications Worth It in 2027?",
-      "url": "https://www.youtube.com/watch?v=h3LmsKHTva4",
-      "publishedAt": "2026-12-28T12:31:22.000Z",
-      "summary": "Are AI certifications worth it in 2027? In 43,480 AI-engineering job postings, the most-mentioned certification appeared in just 1.3% — about one posting in 77. Paragon AI MAG checks what…",
-      "source": "YouTube",
-      "image": "https://i1.ytimg.com/vi/h3LmsKHTva4/hqdefault.jpg",
-      "videoId": "h3LmsKHTva4"
-    },
-    {
       "id": "redcircle-60461f3c-d0cd-49cb-875e-542aa79fcd16",
       "type": "podcast",
       "title": "How to Make a Game with AI for Free",
@@ -191,18 +203,6 @@
       "summary": "Watch the full video: By Paragon AI MAG — a new AI guide every day. Subscribe free so you never miss an episode. Thanks for reading! Subscribe for free to receive new posts and support my…",
       "source": "Substack",
       "image": "https://substackcdn.com/image/youtube/w_728,c_limit/70Bs5eCI51s"
-    },
-    {
-      "id": "redcircle-c4d8814d-b9c3-4fa7-b62b-aa2969778146",
-      "type": "podcast",
-      "title": "How to Use Grok AI: Free, Fast, Real-Time",
-      "url": "https://redcircle.com/shows/cbce814a-d451-4913-a015-fe05b4d0e059/episodes/d6f2d414-7946-478b-b593-890fd1c93bf4",
-      "publishedAt": "2026-12-24T12:40:46.000Z",
-      "summary": "Paragon AI MAG — a new AI guide every day. Follow Paragon AI MAG so you never miss an episode. Grok reads X live, so it is the fastest AI — and in one 766-query study it was wrong or partly…",
-      "source": "RedCircle",
-      "image": "https://media.redcircle.com/images/2026/12/24/12/0459b2cc-bb00-4a8a-84e7-3a808d1e7f01_podcast-cover.jpg",
-      "audio": "https://audio4.redcircle.com/episodes/d6f2d414-7946-478b-b593-890fd1c93bf4/stream.mp3",
-      "duration": "3922"
     },
     {
       "id": "substack-https://paragonaimag.substack.com/p/how-to-use-grok-ai-free-fast-real",
